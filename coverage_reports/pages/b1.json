@@ -1,8 +1,8 @@
 var g_data = {
 b37:[{dummy:0},
 {anchor:'cvg38',items:[{z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/kernel.sv',l:'64',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/kernel.sv',l:'64',h:'10447',c:'g'}
 ]},
 {anchor:'cvg39',items:[{z:'        if (shift == 1\'b1) begin',f:'rtl/kernel.sv',l:'89',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (shift == 1\'b1) begin',f:'rtl/kernel.sv',l:'89',h:'2912',c:'g'}
@@ -10,8 +10,8 @@ b37:[{dummy:0},
 ]}],
 b40:[{dummy:0},
 {anchor:'cvg41',items:[{z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/kernel.sv',l:'64',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/kernel.sv',l:'64',h:'10447',c:'g'}
 ]},
 {anchor:'cvg42',items:[{z:'        if (shift == 1\'b1) begin',f:'rtl/kernel.sv',l:'89',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (shift == 1\'b1) begin',f:'rtl/kernel.sv',l:'89',h:'2912',c:'g'}
@@ -19,8 +19,8 @@ b40:[{dummy:0},
 ]}],
 b9:[{dummy:0},
 {anchor:'cvg44',items:[{z:'        if (~RESETn) begin',f:'rtl/control_signals.sv',l:'57',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/control_signals.sv',l:'57',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/control_signals.sv',l:'64',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/control_signals.sv',l:'57',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/control_signals.sv',l:'64',h:'10447',c:'g'}
 ]},
 {anchor:'cvg45',items:[{z:'        if (q_1 && ((counter >= 5\'b00011) && (counter <= 5\'b11100))) begi...',f:'rtl/control_signals.sv',l:'127',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (q_1 && ((counter >= 5\'b00011) && (counter <= 5\'b11100))) begi...',f:'rtl/control_signals.sv',l:'127',h:'1350',c:'g'}
@@ -44,8 +44,8 @@ b9:[{dummy:0},
 ]}],
 b43:[{dummy:0},
 {anchor:'cvg44',items:[{z:'        if (~RESETn) begin',f:'rtl/control_signals.sv',l:'57',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/control_signals.sv',l:'57',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/control_signals.sv',l:'64',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/control_signals.sv',l:'57',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/control_signals.sv',l:'64',h:'10447',c:'g'}
 ]},
 {anchor:'cvg45',items:[{z:'        if (q_1 && ((counter >= 5\'b00011) && (counter <= 5\'b11100))) begi...',f:'rtl/control_signals.sv',l:'127',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (q_1 && ((counter >= 5\'b00011) && (counter <= 5\'b11100))) begi...',f:'rtl/control_signals.sv',l:'127',h:'1350',c:'g'}
@@ -69,8 +69,8 @@ b43:[{dummy:0},
 ]}],
 b8:[{dummy:0},
 {anchor:'cvg61',items:[{z:'        if (~RESETn) begin',f:'rtl/ctrl_unit.sv',l:'54',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/ctrl_unit.sv',l:'54',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/ctrl_unit.sv',l:'60',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/ctrl_unit.sv',l:'54',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/ctrl_unit.sv',l:'60',h:'10447',c:'g'}
 ]},
 {anchor:'cvg62',items:[{z:'        case (curr_state)',f:'rtl/ctrl_unit.sv',l:'81',c:'G',p:'100.00'}
 ,{cr:'c',t:'T',z:'            RESET: begin',f:'rtl/ctrl_unit.sv',l:'86',h:'1360',c:'g'}
@@ -99,8 +99,8 @@ b8:[{dummy:0},
 ]}],
 b60:[{dummy:0},
 {anchor:'cvg61',items:[{z:'        if (~RESETn) begin',f:'rtl/ctrl_unit.sv',l:'54',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/ctrl_unit.sv',l:'54',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/ctrl_unit.sv',l:'60',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/ctrl_unit.sv',l:'54',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/ctrl_unit.sv',l:'60',h:'10447',c:'g'}
 ]},
 {anchor:'cvg62',items:[{z:'        case (curr_state)',f:'rtl/ctrl_unit.sv',l:'81',c:'G',p:'100.00'}
 ,{cr:'c',t:'T',z:'            RESET: begin',f:'rtl/ctrl_unit.sv',l:'86',h:'1360',c:'g'}
@@ -129,8 +129,8 @@ b60:[{dummy:0},
 ]}],
 b7:[{dummy:0},
 {anchor:'cvg71',items:[{z:'        if (~RESETn) begin',f:'rtl/result_register.sv',l:'34',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/result_register.sv',l:'34',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/result_register.sv',l:'37',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/result_register.sv',l:'34',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/result_register.sv',l:'37',h:'10447',c:'g'}
 ]},
 {anchor:'cvg72',items:[{z:'        if (shift_out == 1\'b1) begin',f:'rtl/result_register.sv',l:'51',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (shift_out == 1\'b1) begin',f:'rtl/result_register.sv',l:'51',h:'2698',c:'g'}
@@ -138,8 +138,8 @@ b7:[{dummy:0},
 ]}],
 b70:[{dummy:0},
 {anchor:'cvg71',items:[{z:'        if (~RESETn) begin',f:'rtl/result_register.sv',l:'34',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/result_register.sv',l:'34',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/result_register.sv',l:'37',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/result_register.sv',l:'34',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/result_register.sv',l:'37',h:'10447',c:'g'}
 ]},
 {anchor:'cvg72',items:[{z:'        if (shift_out == 1\'b1) begin',f:'rtl/result_register.sv',l:'51',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (shift_out == 1\'b1) begin',f:'rtl/result_register.sv',l:'51',h:'2698',c:'g'}
@@ -147,8 +147,8 @@ b70:[{dummy:0},
 ]}],
 b12:[{dummy:0},
 {anchor:'cvg26',items:[{z:'    if (~HRESETn) begin',f:'rtl/apb_convolver_wrapper.sv',l:'59',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'    if (~HRESETn) begin',f:'rtl/apb_convolver_wrapper.sv',l:'59',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'    end else begin',f:'rtl/apb_convolver_wrapper.sv',l:'68',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'    if (~HRESETn) begin',f:'rtl/apb_convolver_wrapper.sv',l:'59',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'    end else begin',f:'rtl/apb_convolver_wrapper.sv',l:'68',h:'10447',c:'g'}
 ]},
 {anchor:'cvg27',items:[{z:'        if (PSEL && PENABLE && !PWRITE) begin',f:'rtl/apb_convolver_wrapper.sv',l:'88',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (PSEL && PENABLE && !PWRITE) begin',f:'rtl/apb_convolver_wrapper.sv',l:'88',h:'1352',c:'g'}
@@ -179,8 +179,8 @@ b12:[{dummy:0},
 ]}],
 b25:[{dummy:0},
 {anchor:'cvg26',items:[{z:'    if (~HRESETn) begin',f:'rtl/apb_convolver_wrapper.sv',l:'59',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'    if (~HRESETn) begin',f:'rtl/apb_convolver_wrapper.sv',l:'59',h:'589',c:'g'}
-,{cr:'c',t:'E',z:'    end else begin',f:'rtl/apb_convolver_wrapper.sv',l:'68',h:'10142',c:'g'}
+,{cr:'c',t:'I',z:'    if (~HRESETn) begin',f:'rtl/apb_convolver_wrapper.sv',l:'59',h:'462',c:'g'}
+,{cr:'c',t:'E',z:'    end else begin',f:'rtl/apb_convolver_wrapper.sv',l:'68',h:'10447',c:'g'}
 ]},
 {anchor:'cvg27',items:[{z:'        if (PSEL && PENABLE && !PWRITE) begin',f:'rtl/apb_convolver_wrapper.sv',l:'88',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (PSEL && PENABLE && !PWRITE) begin',f:'rtl/apb_convolver_wrapper.sv',l:'88',h:'1352',c:'g'}
@@ -724,12 +724,12 @@ b1071:[{dummy:0},
 ]}],
 b1075:[{dummy:0},
 {anchor:'cvg1076',items:[{z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',h:'585',c:'g'}
-,{cr:'c',t:'A',z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',h:'8792',c:'g'}
+,{cr:'c',t:'I',z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',h:'458',c:'g'}
+,{cr:'c',t:'A',z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',h:'9097',c:'g'}
 ]},
 {anchor:'cvg1077',items:[{z:'            if (vif.RESETn        == 1\'b1 && // out of reset',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'95',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'            if (vif.RESETn        == 1\'b1 && // out of reset',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'95',h:'1350',c:'g'}
-,{cr:'c',t:'A',z:'            if (vif.RESETn        == 1\'b1 && // out of reset',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'95',h:'8027',c:'g'}
+,{cr:'c',t:'A',z:'            if (vif.RESETn        == 1\'b1 && // out of reset',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'95',h:'8205',c:'g'}
 ]},
 {anchor:'cvg1078',items:[{z:'                if (!prev_addr_valid || vif.ADDR != prev_addr) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'101',c:'Y',p:'50.00'}
 ,{cr:'c',t:'I',z:'                if (!prev_addr_valid || vif.ADDR != prev_addr) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'101',h:'1350',c:'g'}
@@ -1607,7 +1607,7 @@ b1330:[{dummy:0},
 b1333:[{dummy:0},
 {anchor:'cvg1334',items:[{z:'            if (m_apb_config.m_vif.PSEL    == 1\'b1 &&',f:'tb/uvc/apb_uvc/apb_monitor.svh',l:'57',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'            if (m_apb_config.m_vif.PSEL    == 1\'b1 &&',f:'tb/uvc/apb_uvc/apb_monitor.svh',l:'57',h:'2828',c:'g'}
-,{cr:'c',t:'A',z:'            if (m_apb_config.m_vif.PSEL    == 1\'b1 &&',f:'tb/uvc/apb_uvc/apb_monitor.svh',l:'57',h:'7718',c:'g'}
+,{cr:'c',t:'A',z:'            if (m_apb_config.m_vif.PSEL    == 1\'b1 &&',f:'tb/uvc/apb_uvc/apb_monitor.svh',l:'57',h:'7932',c:'g'}
 ]}],
 b1340:[{dummy:0},
 {anchor:'cvg1341',items:[{z:'        if (!uvm_config_db#(apb_config)::get(this, &#34;*&#34;, &#34;config&#34;...',f:'tb/uvc/apb_uvc/apb_agent.svh',l:'45',c:'Y',p:'50.00'}
@@ -4034,8 +4034,8 @@ b2352:[{dummy:0},
 ]}],
 b10:[{dummy:0},
 {anchor:'cvg2379',items:[{z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',h:'1178',c:'g'}
-,{cr:'c',t:'E',z:'        end else begin',f:'rtl/kernel.sv',l:'64',h:'20284',c:'g'}
+,{cr:'c',t:'I',z:'        if (~RESETn) begin',f:'rtl/kernel.sv',l:'56',h:'924',c:'g'}
+,{cr:'c',t:'E',z:'        end else begin',f:'rtl/kernel.sv',l:'64',h:'20894',c:'g'}
 ]},
 {anchor:'cvg2380',items:[{z:'        if (shift == 1\'b1) begin',f:'rtl/kernel.sv',l:'89',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (shift == 1\'b1) begin',f:'rtl/kernel.sv',l:'89',h:'5824',c:'g'}
@@ -4556,12 +4556,12 @@ b2556:[{dummy:0},
 ]}],
 b2560:[{dummy:0},
 {anchor:'cvg2561',items:[{z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',h:'585',c:'g'}
-,{cr:'c',t:'A',z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',h:'8792',c:'g'}
+,{cr:'c',t:'I',z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',h:'458',c:'g'}
+,{cr:'c',t:'A',z:'            if (vif.RESETn == 1\'b0) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'91',h:'9097',c:'g'}
 ]},
 {anchor:'cvg2562',items:[{z:'            if (vif.RESETn        == 1\'b1 && // out of reset',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'95',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'            if (vif.RESETn        == 1\'b1 && // out of reset',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'95',h:'1350',c:'g'}
-,{cr:'c',t:'A',z:'            if (vif.RESETn        == 1\'b1 && // out of reset',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'95',h:'8027',c:'g'}
+,{cr:'c',t:'A',z:'            if (vif.RESETn        == 1\'b1 && // out of reset',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'95',h:'8205',c:'g'}
 ]},
 {anchor:'cvg2563',items:[{z:'                if (!prev_addr_valid || vif.ADDR != prev_addr) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'101',c:'Y',p:'50.00'}
 ,{cr:'c',t:'I',z:'                if (!prev_addr_valid || vif.ADDR != prev_addr) begin',f:'tb/uvc/main_mod_uvc/mm_monitor.svh',l:'101',h:'1350',c:'g'}
@@ -5439,7 +5439,7 @@ b2815:[{dummy:0},
 b2818:[{dummy:0},
 {anchor:'cvg2819',items:[{z:'            if (m_apb_config.m_vif.PSEL    == 1\'b1 &&',f:'tb/uvc/apb_uvc/apb_monitor.svh',l:'57',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'            if (m_apb_config.m_vif.PSEL    == 1\'b1 &&',f:'tb/uvc/apb_uvc/apb_monitor.svh',l:'57',h:'2828',c:'g'}
-,{cr:'c',t:'A',z:'            if (m_apb_config.m_vif.PSEL    == 1\'b1 &&',f:'tb/uvc/apb_uvc/apb_monitor.svh',l:'57',h:'7718',c:'g'}
+,{cr:'c',t:'A',z:'            if (m_apb_config.m_vif.PSEL    == 1\'b1 &&',f:'tb/uvc/apb_uvc/apb_monitor.svh',l:'57',h:'7932',c:'g'}
 ]}],
 b2825:[{dummy:0},
 {anchor:'cvg2826',items:[{z:'        if (!uvm_config_db#(apb_config)::get(this, &#34;*&#34;, &#34;config&#34;...',f:'tb/uvc/apb_uvc/apb_agent.svh',l:'45',c:'Y',p:'50.00'}
