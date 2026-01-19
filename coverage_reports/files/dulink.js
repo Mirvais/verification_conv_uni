@@ -1,0 +1,2 @@
+var g_data = {"8":["GEO_LIB.apb_timer",70.30,1],"11":["GEO_LIB.control_signals",80.91,1],"12":["GEO_LIB.control_unit",91.58,1],"10":["GEO_LIB.kernel",74.50,1],"9":["GEO_LIB.main_module_c",37.50,1],"13":["GEO_LIB.result_register",81.55,1],"14":["GEO_LIB.wrapper_sram",51.28,1],"3":["work.apb_if",68.67,1],"5":["work.apb_tb_pkg",17.81,1],"2":["work.mm_if",30.55,1],"1":["work.reset_if",75.00,1],"4":["work.sram_if",51.28,1],"7":["work.tb_top",87.50,1]};
+processDuLinks(g_data);

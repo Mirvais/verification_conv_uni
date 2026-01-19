@@ -1,0 +1,848 @@
+var g_data = {
+e9:[{dummy:0}
+,{anchor:'cvg51',items:[{s:'3',x:'FE',z:'((W & EN) & SEL)',c:'R',p:'33.33',d:'0',F:'1'}
+,{}
+,{z:'W',c:'g',r:'',i:''}
+,{z:'EN',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'SEL',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'W_0',h1:'1',t:'e',c1:'(SEL && EN)'}
+,{n:'2',z:'W_1',h1:'1',t:'e',c1:'(SEL && EN)'}
+,{n:'3',z:'EN_0',h1:'0',t:'e',c1:'(SEL && W)'}
+,{n:'4',z:'EN_1',h1:'1',t:'e',c1:'(SEL && W)'}
+,{n:'5',z:'SEL_0',h1:'0',t:'e',c1:'(W & EN)'}
+,{n:'6',z:'SEL_1',h1:'1',t:'e',c1:'(W & EN)'}
+]}
+],
+c9:[{dummy:0}
+,{anchor:'cvg53',items:[{s:'3',x:'FC',z:'((q_1 && (counter >= 3)) && (counter <= 28))',c:'Y',p:'66.66',d:'0',F:'1'}
+,{}
+,{z:'q_1',c:'g',r:'',i:''}
+,{z:'(counter >= 3)',c:'g',r:'',i:''}
+,{z:'(counter <= 28)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'q_1_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'q_1_1',h1:'1',t:'c',c1:'((counter <= 28) && (counter >= 3))'}
+,{n:'3',z:'(counter >= 3)_0',h1:'1',t:'c',c1:'q_1'}
+,{n:'4',z:'(counter >= 3)_1',h1:'1',t:'c',c1:'((counter <= 28) && q_1)'}
+,{n:'5',z:'(counter <= 28)_0',h1:'0',t:'c',c1:'(q_1 && (counter >= 3))'}
+,{n:'6',z:'(counter <= 28)_1',h1:'1',t:'c',c1:'(q_1 && (counter >= 3))'}
+]}
+,{anchor:'cvg55',cr:'c',items:[{s:'3',x:'FC',z:'(wensel && (rel_addr == 4))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'wensel',c:'g',r:'',i:''}
+,{z:'(rel_addr == 4)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'wensel_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'wensel_1',h1:'1',t:'c',c1:'(rel_addr == 4)'}
+,{n:'3',z:'(rel_addr == 4)_0',h1:'1',t:'c',c1:'wensel'}
+,{n:'4',z:'(rel_addr == 4)_1',h1:'1',t:'c',c1:'wensel'}
+]}
+,{anchor:'cvg57',cr:'c',items:[{s:'3',x:'FC',z:'(wensel && (rel_addr == 3))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'wensel',c:'g',r:'',i:''}
+,{z:'(rel_addr == 3)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'wensel_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'wensel_1',h1:'1',t:'c',c1:'(rel_addr == 3)'}
+,{n:'3',z:'(rel_addr == 3)_0',h1:'1',t:'c',c1:'wensel'}
+,{n:'4',z:'(rel_addr == 3)_1',h1:'1',t:'c',c1:'wensel'}
+]}
+,{anchor:'cvg59',items:[{s:'3',x:'FC',z:'(((~W && EN) && SEL) && rel_addr[2])',c:'Y',p:'50.00',d:'0',F:'1'}
+,{}
+,{z:'W',c:'g',r:'',i:''}
+,{z:'EN',c:'g',r:'',i:''}
+,{z:'SEL',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'rel_addr[2]',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'W_0',h1:'1',t:'c',c1:'(rel_addr[2] && SEL && EN)'}
+,{n:'2',z:'W_1',h1:'1',t:'c',c1:'-'}
+,{n:'3',z:'EN_0',h1:'1',t:'c',c1:'~W'}
+,{n:'4',z:'EN_1',h1:'1',t:'c',c1:'(rel_addr[2] && SEL && ~W)'}
+,{n:'5',z:'SEL_0',h1:'0',t:'c',c1:'(~W && EN)'}
+,{n:'6',z:'SEL_1',h1:'1',t:'c',c1:'(rel_addr[2] && (~W && EN))'}
+,{n:'7',z:'rel_addr[2]_0',h1:'0',t:'c',c1:'((~W && EN) && SEL)'}
+,{n:'8',z:'rel_addr[2]_1',h1:'1',t:'c',c1:'((~W && EN) && SEL)'}
+]}
+],
+e43:[{dummy:0}
+,{anchor:'cvg51',items:[{s:'3',x:'FE',z:'((W & EN) & SEL)',c:'R',p:'33.33',d:'0',F:'1'}
+,{}
+,{z:'W',c:'g',r:'',i:''}
+,{z:'EN',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'SEL',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'W_0',h1:'1',t:'e',c1:'(SEL && EN)'}
+,{n:'2',z:'W_1',h1:'1',t:'e',c1:'(SEL && EN)'}
+,{n:'3',z:'EN_0',h1:'0',t:'e',c1:'(SEL && W)'}
+,{n:'4',z:'EN_1',h1:'1',t:'e',c1:'(SEL && W)'}
+,{n:'5',z:'SEL_0',h1:'0',t:'e',c1:'(W & EN)'}
+,{n:'6',z:'SEL_1',h1:'1',t:'e',c1:'(W & EN)'}
+]}
+],
+c43:[{dummy:0}
+,{anchor:'cvg53',items:[{s:'3',x:'FC',z:'((q_1 && (counter >= 3)) && (counter <= 28))',c:'Y',p:'66.66',d:'0',F:'1'}
+,{}
+,{z:'q_1',c:'g',r:'',i:''}
+,{z:'(counter >= 3)',c:'g',r:'',i:''}
+,{z:'(counter <= 28)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'q_1_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'q_1_1',h1:'1',t:'c',c1:'((counter <= 28) && (counter >= 3))'}
+,{n:'3',z:'(counter >= 3)_0',h1:'1',t:'c',c1:'q_1'}
+,{n:'4',z:'(counter >= 3)_1',h1:'1',t:'c',c1:'((counter <= 28) && q_1)'}
+,{n:'5',z:'(counter <= 28)_0',h1:'0',t:'c',c1:'(q_1 && (counter >= 3))'}
+,{n:'6',z:'(counter <= 28)_1',h1:'1',t:'c',c1:'(q_1 && (counter >= 3))'}
+]}
+,{anchor:'cvg55',cr:'c',items:[{s:'3',x:'FC',z:'(wensel && (rel_addr == 4))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'wensel',c:'g',r:'',i:''}
+,{z:'(rel_addr == 4)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'wensel_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'wensel_1',h1:'1',t:'c',c1:'(rel_addr == 4)'}
+,{n:'3',z:'(rel_addr == 4)_0',h1:'1',t:'c',c1:'wensel'}
+,{n:'4',z:'(rel_addr == 4)_1',h1:'1',t:'c',c1:'wensel'}
+]}
+,{anchor:'cvg57',cr:'c',items:[{s:'3',x:'FC',z:'(wensel && (rel_addr == 3))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'wensel',c:'g',r:'',i:''}
+,{z:'(rel_addr == 3)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'wensel_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'wensel_1',h1:'1',t:'c',c1:'(rel_addr == 3)'}
+,{n:'3',z:'(rel_addr == 3)_0',h1:'1',t:'c',c1:'wensel'}
+,{n:'4',z:'(rel_addr == 3)_1',h1:'1',t:'c',c1:'wensel'}
+]}
+,{anchor:'cvg59',items:[{s:'3',x:'FC',z:'(((~W && EN) && SEL) && rel_addr[2])',c:'Y',p:'50.00',d:'0',F:'1'}
+,{}
+,{z:'W',c:'g',r:'',i:''}
+,{z:'EN',c:'g',r:'',i:''}
+,{z:'SEL',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'rel_addr[2]',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'W_0',h1:'1',t:'c',c1:'(rel_addr[2] && SEL && EN)'}
+,{n:'2',z:'W_1',h1:'1',t:'c',c1:'-'}
+,{n:'3',z:'EN_0',h1:'1',t:'c',c1:'~W'}
+,{n:'4',z:'EN_1',h1:'1',t:'c',c1:'(rel_addr[2] && SEL && ~W)'}
+,{n:'5',z:'SEL_0',h1:'0',t:'c',c1:'(~W && EN)'}
+,{n:'6',z:'SEL_1',h1:'1',t:'c',c1:'(rel_addr[2] && (~W && EN))'}
+,{n:'7',z:'rel_addr[2]_0',h1:'0',t:'c',c1:'((~W && EN) && SEL)'}
+,{n:'8',z:'rel_addr[2]_1',h1:'1',t:'c',c1:'((~W && EN) && SEL)'}
+]}
+],
+c12:[{dummy:0}
+,{anchor:'cvg33',cr:'c',items:[{s:'3',x:'FC',z:'((PSEL && PENABLE) && ~PWRITE)',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'PSEL',c:'g',r:'',i:''}
+,{z:'PENABLE',c:'g',r:'',i:''}
+,{z:'PWRITE',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'PSEL_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'PSEL_1',h1:'1',t:'c',c1:'(~PWRITE && PENABLE)'}
+,{n:'3',z:'PENABLE_0',h1:'1',t:'c',c1:'PSEL'}
+,{n:'4',z:'PENABLE_1',h1:'1',t:'c',c1:'(~PWRITE && PSEL)'}
+,{n:'5',z:'PWRITE_0',h1:'1',t:'c',c1:'(PSEL && PENABLE)'}
+,{n:'6',z:'PWRITE_1',h1:'1',t:'c',c1:'(PSEL && PENABLE)'}
+]}
+,{anchor:'cvg35',cr:'c',items:[{s:'3',x:'FC',z:'((PSEL && PENABLE) && PWRITE)',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'PSEL',c:'g',r:'',i:''}
+,{z:'PENABLE',c:'g',r:'',i:''}
+,{z:'PWRITE',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'PSEL_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'PSEL_1',h1:'1',t:'c',c1:'(PWRITE && PENABLE)'}
+,{n:'3',z:'PENABLE_0',h1:'1',t:'c',c1:'PSEL'}
+,{n:'4',z:'PENABLE_1',h1:'1',t:'c',c1:'(PWRITE && PSEL)'}
+,{n:'5',z:'PWRITE_0',h1:'1',t:'c',c1:'(PSEL && PENABLE)'}
+,{n:'6',z:'PWRITE_1',h1:'1',t:'c',c1:'(PSEL && PENABLE)'}
+]}
+],
+c25:[{dummy:0}
+,{anchor:'cvg33',cr:'c',items:[{s:'3',x:'FC',z:'((PSEL && PENABLE) && ~PWRITE)',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'PSEL',c:'g',r:'',i:''}
+,{z:'PENABLE',c:'g',r:'',i:''}
+,{z:'PWRITE',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'PSEL_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'PSEL_1',h1:'1',t:'c',c1:'(~PWRITE && PENABLE)'}
+,{n:'3',z:'PENABLE_0',h1:'1',t:'c',c1:'PSEL'}
+,{n:'4',z:'PENABLE_1',h1:'1',t:'c',c1:'(~PWRITE && PSEL)'}
+,{n:'5',z:'PWRITE_0',h1:'1',t:'c',c1:'(PSEL && PENABLE)'}
+,{n:'6',z:'PWRITE_1',h1:'1',t:'c',c1:'(PSEL && PENABLE)'}
+]}
+,{anchor:'cvg35',cr:'c',items:[{s:'3',x:'FC',z:'((PSEL && PENABLE) && PWRITE)',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'PSEL',c:'g',r:'',i:''}
+,{z:'PENABLE',c:'g',r:'',i:''}
+,{z:'PWRITE',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'PSEL_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'PSEL_1',h1:'1',t:'c',c1:'(PWRITE && PENABLE)'}
+,{n:'3',z:'PENABLE_0',h1:'1',t:'c',c1:'PSEL'}
+,{n:'4',z:'PENABLE_1',h1:'1',t:'c',c1:'(PWRITE && PSEL)'}
+,{n:'5',z:'PWRITE_0',h1:'1',t:'c',c1:'(PSEL && PENABLE)'}
+,{n:'6',z:'PWRITE_1',h1:'1',t:'c',c1:'(PSEL && PENABLE)'}
+]}
+],
+c1075:[{dummy:0}
+,{anchor:'cvg1081',cr:'m',items:[{s:'3',x:'FC',z:'(~this.prev_addr_valid || (vif.ADDR != this.prev_addr))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.prev_addr_valid',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(vif.ADDR != this.prev_addr)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'this.prev_addr_valid_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'this.prev_addr_valid_1',h1:'0',t:'c',c1:'~(vif.ADDR != this.prev_addr)'}
+,{n:'3',z:'(vif.ADDR != this.prev_addr)_0',h1:'0',t:'c',c1:'this.prev_addr_valid'}
+,{n:'4',z:'(vif.ADDR != this.prev_addr)_1',h1:'1',t:'c',c1:'this.prev_addr_valid'}
+]}
+,{anchor:'cvg1083',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg != null) && this.m_cfg.mm_monitor_has_tr_print)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(this.m_cfg != null)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'this.m_cfg.mm_monitor_has_tr_print',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(this.m_cfg != null)_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'(this.m_cfg != null)_1',h1:'0',t:'c',c1:'this.m_cfg.mm_monitor_has_tr_print'}
+,{n:'3',z:'this.m_cfg.mm_monitor_has_tr_print_0',h1:'0',t:'c',c1:'(this.m_cfg != null)'}
+,{n:'4',z:'this.m_cfg.mm_monitor_has_tr_print_1',h1:'0',t:'c',c1:'(this.m_cfg != null)'}
+]}
+],
+e1255:[{dummy:0}
+,{anchor:'cvg1262',cr:'c',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 12))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'this.write',c:'g',r:'',i:''}
+,{z:'(this.addr == 12)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'this.write_0',h1:'1',t:'e',c1:'-'}
+,{n:'2',z:'this.write_1',h1:'1',t:'e',c1:'(this.addr == 12)'}
+,{n:'3',z:'(this.addr == 12)_0',h1:'1',t:'e',c1:'this.write'}
+,{n:'4',z:'(this.addr == 12)_1',h1:'1',t:'e',c1:'this.write'}
+]}
+,{anchor:'cvg1264',cr:'c',items:[{s:'3',x:'FE',z:'(this.write && this.addr inside {0,4,8})',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'this.write',c:'g',r:'',i:''}
+,{z:'(this.addr inside {0,4,8})',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'this.write_0',h1:'1',t:'e',c1:'-'}
+,{n:'2',z:'this.write_1',h1:'1',t:'e',c1:'(this.addr inside {0,4,8})'}
+,{n:'3',z:'(this.addr inside {0,4,8})_0',h1:'1',t:'e',c1:'this.write'}
+,{n:'4',z:'(this.addr inside {0,4,8})_1',h1:'1',t:'e',c1:'this.write'}
+]}
+,{anchor:'cvg1266',cr:'c',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 16))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'this.write',c:'g',r:'',i:''}
+,{z:'(this.addr == 16)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'this.write_0',h1:'1',t:'e',c1:'-'}
+,{n:'2',z:'this.write_1',h1:'1',t:'e',c1:'(this.addr == 16)'}
+,{n:'3',z:'(this.addr == 16)_0',h1:'1',t:'e',c1:'this.write'}
+,{n:'4',z:'(this.addr == 16)_1',h1:'1',t:'e',c1:'this.write'}
+]}
+,{anchor:'cvg1268',items:[{s:'3',x:'FE',z:'(~this.write && (this.addr == 20))',c:'Y',p:'50.00',d:'0',F:'1'}
+,{}
+,{z:'this.write',c:'g',r:'',i:''}
+,{z:'(this.addr == 20)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'this.write_0',h1:'1',t:'e',c1:'(this.addr == 20)'}
+,{n:'2',z:'this.write_1',h1:'1',t:'e',c1:'-'}
+,{n:'3',z:'(this.addr == 20)_0',h1:'0',t:'e',c1:'~this.write'}
+,{n:'4',z:'(this.addr == 20)_1',h1:'1',t:'e',c1:'~this.write'}
+]}
+],
+c1281:[{dummy:0}
+,{anchor:'cvg1288',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_apb_config != null) && this.m_apb_config.apb_has_print_transactions)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(this.m_apb_config != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.m_apb_config.apb_has_print_transactions',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(this.m_apb_config != null)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.m_apb_config != null)_1',h1:'0',t:'c',c1:'this.m_apb_config.apb_has_print_transactions'}
+,{n:'3',z:'this.m_apb_config.apb_has_print_transactions_0',h1:'0',t:'c',c1:'(this.m_apb_config != null)'}
+,{n:'4',z:'this.m_apb_config.apb_has_print_transactions_1',h1:'0',t:'c',c1:'(this.m_apb_config != null)'}
+]}
+],
+c1477:[{dummy:0}
+,{anchor:'cvg1480',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_sram_cfg.has_ready && this.m_sram_cfg.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.m_sram_cfg.has_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.m_sram_cfg.gate_reads_with_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.m_sram_cfg.has_ready_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.m_sram_cfg.has_ready_1',h1:'0',t:'c',c1:'this.m_sram_cfg.gate_reads_with_ready'}
+,{n:'3',z:'this.m_sram_cfg.gate_reads_with_ready_0',h1:'0',t:'c',c1:'this.m_sram_cfg.has_ready'}
+,{n:'4',z:'this.m_sram_cfg.gate_reads_with_ready_1',h1:'0',t:'c',c1:'this.m_sram_cfg.has_ready'}
+]}
+],
+c1495:[{dummy:0}
+,{anchor:'cvg1500',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_config.has_ready && this.m_config.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.m_config.has_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.m_config.gate_reads_with_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.m_config.has_ready_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.m_config.has_ready_1',h1:'0',t:'c',c1:'this.m_config.gate_reads_with_ready'}
+,{n:'3',z:'this.m_config.gate_reads_with_ready_0',h1:'0',t:'c',c1:'this.m_config.has_ready'}
+,{n:'4',z:'this.m_config.gate_reads_with_ready_1',h1:'0',t:'c',c1:'this.m_config.has_ready'}
+]}
+,{anchor:'cvg1502',cr:'m',items:[{s:'3',x:'FC',z:'(have_last && (m_config.m_vif.cb_mon.ADDR === last_addr))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'have_last',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(m_config.m_vif.cb_mon.ADDR === last_addr)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'have_last_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'have_last_1',h1:'0',t:'c',c1:'(m_config.m_vif.cb_mon.ADDR === last_addr)'}
+,{n:'3',z:'(m_config.m_vif.cb_mon.ADDR === last_addr)_0',h1:'0',t:'c',c1:'have_last'}
+,{n:'4',z:'(m_config.m_vif.cb_mon.ADDR === last_addr)_1',h1:'0',t:'c',c1:'have_last'}
+]}
+],
+c1597:[{dummy:0}
+,{anchor:'cvg1602',cr:'m',items:[{s:'3',x:'FC',z:'(this.fixed_write_values && (size(this.fixed_inputs) != this.num_writes))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.fixed_write_values',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(size(this.fixed_inputs) != this.num_writes)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.fixed_write_values_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.fixed_write_values_1',h1:'0',t:'c',c1:'(size(this.fixed_inputs) != this.num_writes)'}
+,{n:'3',z:'(size(this.fixed_inputs) != this.num_writes)_0',h1:'0',t:'c',c1:'this.fixed_write_values'}
+,{n:'4',z:'(size(this.fixed_inputs) != this.num_writes)_1',h1:'0',t:'c',c1:'this.fixed_write_values'}
+]}
+],
+c1603:[{dummy:0}
+,{anchor:'cvg1610',cr:'m',items:[{s:'3',x:'FC',z:'(this.skip_odd && this.skip_even)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.skip_odd',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.skip_even',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.skip_odd_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.skip_odd_1',h1:'0',t:'c',c1:'this.skip_even'}
+,{n:'3',z:'this.skip_even_0',h1:'0',t:'c',c1:'this.skip_odd'}
+,{n:'4',z:'this.skip_even_1',h1:'0',t:'c',c1:'this.skip_odd'}
+]}
+],
+e1656:[{dummy:0}
+,{anchor:'cvg1659',cr:'m',items:[{s:'5',x:'FE',z:'(this.random_kernel? this.random_kernel_ready: this.golden_loaded)',c:'R',p:'0.00',d:'0',F:'2'}
+,{}
+,{z:'this.random_kernel',c:'r',r:'\'_0\' hit but \'_1\' is not hit',i:'Hit \'_1\' for output ->0'}
+,{z:'this.random_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\' for different outputs'}
+,{z:'this.golden_loaded',c:'r',r:'\'_1\' hit but \'_0\' is not hit',i:'Hit \'_0\' for output ->0'}
+,{}
+,{n:'1',z:'this.random_kernel_0',t:'e',h1:'0',h2:'1',c1:'-',c2:'-'}
+,{n:'2',z:'this.random_kernel_1',t:'e',h1:'0',h2:'0',c1:'-',c2:'-'}
+,{n:'3',z:'this.random_kernel_ready_0',t:'e',h1:'0',h2:'0',c1:'this.random_kernel',c2:'this.random_kernel'}
+,{n:'4',z:'this.random_kernel_ready_1',t:'e',h1:'0',h2:'0',c1:'this.random_kernel',c2:'this.random_kernel'}
+,{n:'5',z:'this.golden_loaded_0',t:'e',h1:'0',h2:'0',c1:'~this.random_kernel',c2:'~this.random_kernel'}
+,{n:'6',z:'this.golden_loaded_1',t:'e',h1:'0',h2:'1',c1:'~this.random_kernel',c2:'~this.random_kernel'}
+]}
+],
+c1676:[{dummy:0}
+,{anchor:'cvg1685',cr:'m',items:[{s:'3',x:'FC',z:'((size(ker_q) < 9) || (size(win1_q) < 9) || (size(win2_q) < 9))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(size(ker_q) < 9)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(size(win1_q) < 9)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(size(win2_q) < 9)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{}
+,{n:'1',z:'(size(ker_q) < 9)_0',h1:'1',t:'c',c1:'~((size(win1_q) < 9) || (size(win2_q) < 9))'}
+,{n:'2',z:'(size(ker_q) < 9)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(size(win1_q) < 9)_0',h1:'1',t:'c',c1:'(~(size(ker_q) < 9) && ~(size(win2_q) < 9))'}
+,{n:'4',z:'(size(win1_q) < 9)_1',h1:'0',t:'c',c1:'~(size(ker_q) < 9)'}
+,{n:'5',z:'(size(win2_q) < 9)_0',h1:'1',t:'c',c1:'(~(size(ker_q) < 9) && ~(size(win1_q) < 9))'}
+,{n:'6',z:'(size(win2_q) < 9)_1',h1:'0',t:'c',c1:'(~(size(ker_q) < 9) && ~(size(win1_q) < 9))'}
+]}
+],
+c1693:[{dummy:0}
+,{anchor:'cvg1829',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(str__[cnt] == 46)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 42)'}
+,{n:'2',z:'(str__[cnt] == 46)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+]}
+,{anchor:'cvg1831',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(str__[cnt] == 46)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 42)'}
+,{n:'2',z:'(str__[cnt] == 46)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+]}
+,{anchor:'cvg1833',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(str__[cnt] == 46)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 42)'}
+,{n:'2',z:'(str__[cnt] == 46)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+]}
+,{anchor:'cvg1835',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(str__[cnt] == 46)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 42)'}
+,{n:'2',z:'(str__[cnt] == 46)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+]}
+],
+c1878:[{dummy:0}
+,{anchor:'cvg1887',items:[{s:'3',x:'FC',z:'(this.m_have_wa && this.m_have_wb && this.m_have_wc)',c:'Y',p:'66.66',d:'0',F:'1'}
+,{}
+,{z:'this.m_have_wa',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'this.m_have_wb',c:'g',r:'',i:''}
+,{z:'this.m_have_wc',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'this.m_have_wa_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.m_have_wa_1',h1:'1',t:'c',c1:'(this.m_have_wb && this.m_have_wc)'}
+,{n:'3',z:'this.m_have_wb_0',h1:'1',t:'c',c1:'this.m_have_wa'}
+,{n:'4',z:'this.m_have_wb_1',h1:'1',t:'c',c1:'(this.m_have_wa && this.m_have_wc)'}
+,{n:'5',z:'this.m_have_wc_0',h1:'1',t:'c',c1:'(this.m_have_wa && this.m_have_wb)'}
+,{n:'6',z:'this.m_have_wc_1',h1:'1',t:'c',c1:'(this.m_have_wa && this.m_have_wb)'}
+]}
+,{anchor:'cvg1889',cr:'m',items:[{s:'3',x:'FC',z:'(~old_ready && this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'old_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.m_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'old_ready_0',h1:'0',t:'c',c1:'this.m_kernel_ready'}
+,{n:'2',z:'old_ready_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'this.m_kernel_ready_0',h1:'0',t:'c',c1:'~old_ready'}
+,{n:'4',z:'this.m_kernel_ready_1',h1:'0',t:'c',c1:'~old_ready'}
+]}
+],
+c1899:[{dummy:0}
+,{anchor:'cvg1903',cr:'c',items:[{s:'3',x:'FC',z:'(tr.write && (tr.addr == 12))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'tr.write',c:'g',r:'',i:''}
+,{z:'(tr.addr == 12)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'tr.write_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'tr.write_1',h1:'1',t:'c',c1:'(tr.addr == 12)'}
+,{n:'3',z:'(tr.addr == 12)_0',h1:'1',t:'c',c1:'tr.write'}
+,{n:'4',z:'(tr.addr == 12)_1',h1:'1',t:'c',c1:'tr.write'}
+]}
+,{anchor:'cvg1905',items:[{s:'3',x:'FC',z:'(~tr.write && (tr.addr == 20) && tr.has_sram_key)',c:'R',p:'33.33',d:'0',F:'1'}
+,{}
+,{z:'tr.write',c:'g',r:'',i:''}
+,{z:'(tr.addr == 20)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'tr.has_sram_key',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'tr.write_0',h1:'1',t:'c',c1:'((tr.addr == 20) && tr.has_sram_key)'}
+,{n:'2',z:'tr.write_1',h1:'1',t:'c',c1:'-'}
+,{n:'3',z:'(tr.addr == 20)_0',h1:'0',t:'c',c1:'~tr.write'}
+,{n:'4',z:'(tr.addr == 20)_1',h1:'1',t:'c',c1:'(~tr.write && tr.has_sram_key)'}
+,{n:'5',z:'tr.has_sram_key_0',h1:'0',t:'c',c1:'(~tr.write && (tr.addr == 20))'}
+,{n:'6',z:'tr.has_sram_key_1',h1:'1',t:'c',c1:'(~tr.write && (tr.addr == 20))'}
+]}
+],
+c1906:[{dummy:0}
+,{anchor:'cvg1913',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_top_cfg.random_kernel && ~this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.m_top_cfg.random_kernel',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'this.m_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.m_top_cfg.random_kernel_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'this.m_top_cfg.random_kernel_1',h1:'0',t:'c',c1:'~this.m_kernel_ready'}
+,{n:'3',z:'this.m_kernel_ready_0',h1:'0',t:'c',c1:'this.m_top_cfg.random_kernel'}
+,{n:'4',z:'this.m_kernel_ready_1',h1:'0',t:'c',c1:'this.m_top_cfg.random_kernel'}
+]}
+],
+c2159:[{dummy:0}
+,{anchor:'cvg2162',cr:'m',items:[{s:'3',x:'FC',z:'((trial_idx == 0) || this.reset_each_trial)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(trial_idx == 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.reset_each_trial',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(trial_idx == 0)_0',h1:'0',t:'c',c1:'~this.reset_each_trial'}
+,{n:'2',z:'(trial_idx == 0)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'this.reset_each_trial_0',h1:'0',t:'c',c1:'~(trial_idx == 0)'}
+,{n:'4',z:'this.reset_each_trial_1',h1:'0',t:'c',c1:'~(trial_idx == 0)'}
+]}
+],
+e2167:[{dummy:0}
+,{anchor:'cvg2169',items:[{s:'3',x:'FE',z:'((result.obs_not_exp_count != 0) || (result.exp_not_obs_count != 0))',c:'Y',p:'50.00',d:'0',F:'1'}
+,{}
+,{z:'(result.obs_not_exp_count != 0)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(result.exp_not_obs_count != 0)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'(result.obs_not_exp_count != 0)_0',h1:'1',t:'e',c1:'~(result.exp_not_obs_count != 0)'}
+,{n:'2',z:'(result.obs_not_exp_count != 0)_1',h1:'0',t:'e',c1:'-'}
+,{n:'3',z:'(result.exp_not_obs_count != 0)_0',h1:'1',t:'e',c1:'~(result.obs_not_exp_count != 0)'}
+,{n:'4',z:'(result.exp_not_obs_count != 0)_1',h1:'1',t:'e',c1:'~(result.obs_not_exp_count != 0)'}
+]}
+],
+c2238:[{dummy:0}
+,{anchor:'cvg2240',cr:'m',items:[{s:'3',x:'FC',z:'((j >= 0) && (this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp]))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(j >= 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{}
+,{n:'1',z:'(j >= 0)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(j >= 0)_1',h1:'0',t:'c',c1:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])'}
+,{n:'3',z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])_0',h1:'1',t:'c',c1:'(j >= 0)'}
+,{n:'4',z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])_1',h1:'0',t:'c',c1:'(j >= 0)'}
+]}
+],
+c2271:[{dummy:0}
+,{anchor:'cvg2274',cr:'m',items:[{s:'3',x:'FC',z:'(this.sb_reset_each_trial && (this.m_sram_scoreboard != null))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.sb_reset_each_trial',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(this.m_sram_scoreboard != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.sb_reset_each_trial_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.sb_reset_each_trial_1',h1:'0',t:'c',c1:'(this.m_sram_scoreboard != null)'}
+,{n:'3',z:'(this.m_sram_scoreboard != null)_0',h1:'0',t:'c',c1:'this.sb_reset_each_trial'}
+,{n:'4',z:'(this.m_sram_scoreboard != null)_1',h1:'0',t:'c',c1:'this.sb_reset_each_trial'}
+]}
+],
+c2324:[{dummy:0}
+,{anchor:'cvg2328',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_sram_scoreboard != null) && (result.mismatches > this.m_base_mismatch_q_sz))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(this.m_sram_scoreboard != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(result.mismatches > this.m_base_mismatch_q_sz)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(this.m_sram_scoreboard != null)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.m_sram_scoreboard != null)_1',h1:'0',t:'c',c1:'(result.mismatches > this.m_base_mismatch_q_sz)'}
+,{n:'3',z:'(result.mismatches > this.m_base_mismatch_q_sz)_0',h1:'0',t:'c',c1:'(this.m_sram_scoreboard != null)'}
+,{n:'4',z:'(result.mismatches > this.m_base_mismatch_q_sz)_1',h1:'0',t:'c',c1:'(this.m_sram_scoreboard != null)'}
+]}
+],
+c2560:[{dummy:0}
+,{anchor:'cvg2566',cr:'m',items:[{s:'3',x:'FC',z:'(~this.prev_addr_valid || (vif.ADDR != this.prev_addr))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.prev_addr_valid',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(vif.ADDR != this.prev_addr)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'this.prev_addr_valid_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'this.prev_addr_valid_1',h1:'0',t:'c',c1:'~(vif.ADDR != this.prev_addr)'}
+,{n:'3',z:'(vif.ADDR != this.prev_addr)_0',h1:'0',t:'c',c1:'this.prev_addr_valid'}
+,{n:'4',z:'(vif.ADDR != this.prev_addr)_1',h1:'1',t:'c',c1:'this.prev_addr_valid'}
+]}
+,{anchor:'cvg2568',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg != null) && this.m_cfg.mm_monitor_has_tr_print)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(this.m_cfg != null)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'this.m_cfg.mm_monitor_has_tr_print',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(this.m_cfg != null)_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'(this.m_cfg != null)_1',h1:'0',t:'c',c1:'this.m_cfg.mm_monitor_has_tr_print'}
+,{n:'3',z:'this.m_cfg.mm_monitor_has_tr_print_0',h1:'0',t:'c',c1:'(this.m_cfg != null)'}
+,{n:'4',z:'this.m_cfg.mm_monitor_has_tr_print_1',h1:'0',t:'c',c1:'(this.m_cfg != null)'}
+]}
+],
+e2740:[{dummy:0}
+,{anchor:'cvg2747',cr:'c',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 12))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'this.write',c:'g',r:'',i:''}
+,{z:'(this.addr == 12)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'this.write_0',h1:'1',t:'e',c1:'-'}
+,{n:'2',z:'this.write_1',h1:'1',t:'e',c1:'(this.addr == 12)'}
+,{n:'3',z:'(this.addr == 12)_0',h1:'1',t:'e',c1:'this.write'}
+,{n:'4',z:'(this.addr == 12)_1',h1:'1',t:'e',c1:'this.write'}
+]}
+,{anchor:'cvg2749',cr:'c',items:[{s:'3',x:'FE',z:'(this.write && this.addr inside {0,4,8})',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'this.write',c:'g',r:'',i:''}
+,{z:'(this.addr inside {0,4,8})',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'this.write_0',h1:'1',t:'e',c1:'-'}
+,{n:'2',z:'this.write_1',h1:'1',t:'e',c1:'(this.addr inside {0,4,8})'}
+,{n:'3',z:'(this.addr inside {0,4,8})_0',h1:'1',t:'e',c1:'this.write'}
+,{n:'4',z:'(this.addr inside {0,4,8})_1',h1:'1',t:'e',c1:'this.write'}
+]}
+,{anchor:'cvg2751',cr:'c',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 16))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'this.write',c:'g',r:'',i:''}
+,{z:'(this.addr == 16)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'this.write_0',h1:'1',t:'e',c1:'-'}
+,{n:'2',z:'this.write_1',h1:'1',t:'e',c1:'(this.addr == 16)'}
+,{n:'3',z:'(this.addr == 16)_0',h1:'1',t:'e',c1:'this.write'}
+,{n:'4',z:'(this.addr == 16)_1',h1:'1',t:'e',c1:'this.write'}
+]}
+,{anchor:'cvg2753',items:[{s:'3',x:'FE',z:'(~this.write && (this.addr == 20))',c:'Y',p:'50.00',d:'0',F:'1'}
+,{}
+,{z:'this.write',c:'g',r:'',i:''}
+,{z:'(this.addr == 20)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'this.write_0',h1:'1',t:'e',c1:'(this.addr == 20)'}
+,{n:'2',z:'this.write_1',h1:'1',t:'e',c1:'-'}
+,{n:'3',z:'(this.addr == 20)_0',h1:'0',t:'e',c1:'~this.write'}
+,{n:'4',z:'(this.addr == 20)_1',h1:'1',t:'e',c1:'~this.write'}
+]}
+],
+c2766:[{dummy:0}
+,{anchor:'cvg2773',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_apb_config != null) && this.m_apb_config.apb_has_print_transactions)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(this.m_apb_config != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.m_apb_config.apb_has_print_transactions',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(this.m_apb_config != null)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.m_apb_config != null)_1',h1:'0',t:'c',c1:'this.m_apb_config.apb_has_print_transactions'}
+,{n:'3',z:'this.m_apb_config.apb_has_print_transactions_0',h1:'0',t:'c',c1:'(this.m_apb_config != null)'}
+,{n:'4',z:'this.m_apb_config.apb_has_print_transactions_1',h1:'0',t:'c',c1:'(this.m_apb_config != null)'}
+]}
+],
+c2962:[{dummy:0}
+,{anchor:'cvg2965',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_sram_cfg.has_ready && this.m_sram_cfg.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.m_sram_cfg.has_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.m_sram_cfg.gate_reads_with_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.m_sram_cfg.has_ready_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.m_sram_cfg.has_ready_1',h1:'0',t:'c',c1:'this.m_sram_cfg.gate_reads_with_ready'}
+,{n:'3',z:'this.m_sram_cfg.gate_reads_with_ready_0',h1:'0',t:'c',c1:'this.m_sram_cfg.has_ready'}
+,{n:'4',z:'this.m_sram_cfg.gate_reads_with_ready_1',h1:'0',t:'c',c1:'this.m_sram_cfg.has_ready'}
+]}
+],
+c2980:[{dummy:0}
+,{anchor:'cvg2985',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_config.has_ready && this.m_config.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.m_config.has_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.m_config.gate_reads_with_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.m_config.has_ready_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.m_config.has_ready_1',h1:'0',t:'c',c1:'this.m_config.gate_reads_with_ready'}
+,{n:'3',z:'this.m_config.gate_reads_with_ready_0',h1:'0',t:'c',c1:'this.m_config.has_ready'}
+,{n:'4',z:'this.m_config.gate_reads_with_ready_1',h1:'0',t:'c',c1:'this.m_config.has_ready'}
+]}
+,{anchor:'cvg2987',cr:'m',items:[{s:'3',x:'FC',z:'(have_last && (m_config.m_vif.cb_mon.ADDR === last_addr))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'have_last',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(m_config.m_vif.cb_mon.ADDR === last_addr)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'have_last_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'have_last_1',h1:'0',t:'c',c1:'(m_config.m_vif.cb_mon.ADDR === last_addr)'}
+,{n:'3',z:'(m_config.m_vif.cb_mon.ADDR === last_addr)_0',h1:'0',t:'c',c1:'have_last'}
+,{n:'4',z:'(m_config.m_vif.cb_mon.ADDR === last_addr)_1',h1:'0',t:'c',c1:'have_last'}
+]}
+],
+c3082:[{dummy:0}
+,{anchor:'cvg3087',cr:'m',items:[{s:'3',x:'FC',z:'(this.fixed_write_values && (size(this.fixed_inputs) != this.num_writes))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.fixed_write_values',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(size(this.fixed_inputs) != this.num_writes)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.fixed_write_values_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.fixed_write_values_1',h1:'0',t:'c',c1:'(size(this.fixed_inputs) != this.num_writes)'}
+,{n:'3',z:'(size(this.fixed_inputs) != this.num_writes)_0',h1:'0',t:'c',c1:'this.fixed_write_values'}
+,{n:'4',z:'(size(this.fixed_inputs) != this.num_writes)_1',h1:'0',t:'c',c1:'this.fixed_write_values'}
+]}
+],
+c3088:[{dummy:0}
+,{anchor:'cvg3095',cr:'m',items:[{s:'3',x:'FC',z:'(this.skip_odd && this.skip_even)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.skip_odd',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.skip_even',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.skip_odd_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.skip_odd_1',h1:'0',t:'c',c1:'this.skip_even'}
+,{n:'3',z:'this.skip_even_0',h1:'0',t:'c',c1:'this.skip_odd'}
+,{n:'4',z:'this.skip_even_1',h1:'0',t:'c',c1:'this.skip_odd'}
+]}
+],
+e3141:[{dummy:0}
+,{anchor:'cvg3144',cr:'m',items:[{s:'5',x:'FE',z:'(this.random_kernel? this.random_kernel_ready: this.golden_loaded)',c:'R',p:'0.00',d:'0',F:'2'}
+,{}
+,{z:'this.random_kernel',c:'r',r:'\'_0\' hit but \'_1\' is not hit',i:'Hit \'_1\' for output ->0'}
+,{z:'this.random_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\' for different outputs'}
+,{z:'this.golden_loaded',c:'r',r:'\'_1\' hit but \'_0\' is not hit',i:'Hit \'_0\' for output ->0'}
+,{}
+,{n:'1',z:'this.random_kernel_0',t:'e',h1:'0',h2:'1',c1:'-',c2:'-'}
+,{n:'2',z:'this.random_kernel_1',t:'e',h1:'0',h2:'0',c1:'-',c2:'-'}
+,{n:'3',z:'this.random_kernel_ready_0',t:'e',h1:'0',h2:'0',c1:'this.random_kernel',c2:'this.random_kernel'}
+,{n:'4',z:'this.random_kernel_ready_1',t:'e',h1:'0',h2:'0',c1:'this.random_kernel',c2:'this.random_kernel'}
+,{n:'5',z:'this.golden_loaded_0',t:'e',h1:'0',h2:'0',c1:'~this.random_kernel',c2:'~this.random_kernel'}
+,{n:'6',z:'this.golden_loaded_1',t:'e',h1:'0',h2:'1',c1:'~this.random_kernel',c2:'~this.random_kernel'}
+]}
+],
+c3161:[{dummy:0}
+,{anchor:'cvg3170',cr:'m',items:[{s:'3',x:'FC',z:'((size(ker_q) < 9) || (size(win1_q) < 9) || (size(win2_q) < 9))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(size(ker_q) < 9)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(size(win1_q) < 9)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(size(win2_q) < 9)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{}
+,{n:'1',z:'(size(ker_q) < 9)_0',h1:'1',t:'c',c1:'~((size(win1_q) < 9) || (size(win2_q) < 9))'}
+,{n:'2',z:'(size(ker_q) < 9)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(size(win1_q) < 9)_0',h1:'1',t:'c',c1:'(~(size(ker_q) < 9) && ~(size(win2_q) < 9))'}
+,{n:'4',z:'(size(win1_q) < 9)_1',h1:'0',t:'c',c1:'~(size(ker_q) < 9)'}
+,{n:'5',z:'(size(win2_q) < 9)_0',h1:'1',t:'c',c1:'(~(size(ker_q) < 9) && ~(size(win1_q) < 9))'}
+,{n:'6',z:'(size(win2_q) < 9)_1',h1:'0',t:'c',c1:'(~(size(ker_q) < 9) && ~(size(win1_q) < 9))'}
+]}
+],
+c3178:[{dummy:0}
+,{anchor:'cvg3314',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(str__[cnt] == 46)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 42)'}
+,{n:'2',z:'(str__[cnt] == 46)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+]}
+,{anchor:'cvg3316',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(str__[cnt] == 46)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 42)'}
+,{n:'2',z:'(str__[cnt] == 46)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+]}
+,{anchor:'cvg3318',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(str__[cnt] == 46)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 42)'}
+,{n:'2',z:'(str__[cnt] == 46)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+]}
+,{anchor:'cvg3320',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(str__[cnt] == 46)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 42)'}
+,{n:'2',z:'(str__[cnt] == 46)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
+]}
+],
+c3363:[{dummy:0}
+,{anchor:'cvg3372',items:[{s:'3',x:'FC',z:'(this.m_have_wa && this.m_have_wb && this.m_have_wc)',c:'Y',p:'66.66',d:'0',F:'1'}
+,{}
+,{z:'this.m_have_wa',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'this.m_have_wb',c:'g',r:'',i:''}
+,{z:'this.m_have_wc',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'this.m_have_wa_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.m_have_wa_1',h1:'1',t:'c',c1:'(this.m_have_wb && this.m_have_wc)'}
+,{n:'3',z:'this.m_have_wb_0',h1:'1',t:'c',c1:'this.m_have_wa'}
+,{n:'4',z:'this.m_have_wb_1',h1:'1',t:'c',c1:'(this.m_have_wa && this.m_have_wc)'}
+,{n:'5',z:'this.m_have_wc_0',h1:'1',t:'c',c1:'(this.m_have_wa && this.m_have_wb)'}
+,{n:'6',z:'this.m_have_wc_1',h1:'1',t:'c',c1:'(this.m_have_wa && this.m_have_wb)'}
+]}
+,{anchor:'cvg3374',cr:'m',items:[{s:'3',x:'FC',z:'(~old_ready && this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'old_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.m_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'old_ready_0',h1:'0',t:'c',c1:'this.m_kernel_ready'}
+,{n:'2',z:'old_ready_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'this.m_kernel_ready_0',h1:'0',t:'c',c1:'~old_ready'}
+,{n:'4',z:'this.m_kernel_ready_1',h1:'0',t:'c',c1:'~old_ready'}
+]}
+],
+c3384:[{dummy:0}
+,{anchor:'cvg3388',cr:'c',items:[{s:'3',x:'FC',z:'(tr.write && (tr.addr == 12))',c:'G',p:'100.00',d:'0',F:'1'}
+,{}
+,{z:'tr.write',c:'g',r:'',i:''}
+,{z:'(tr.addr == 12)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'tr.write_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'tr.write_1',h1:'1',t:'c',c1:'(tr.addr == 12)'}
+,{n:'3',z:'(tr.addr == 12)_0',h1:'1',t:'c',c1:'tr.write'}
+,{n:'4',z:'(tr.addr == 12)_1',h1:'1',t:'c',c1:'tr.write'}
+]}
+,{anchor:'cvg3390',items:[{s:'3',x:'FC',z:'(~tr.write && (tr.addr == 20) && tr.has_sram_key)',c:'R',p:'33.33',d:'0',F:'1'}
+,{}
+,{z:'tr.write',c:'g',r:'',i:''}
+,{z:'(tr.addr == 20)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'tr.has_sram_key',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'tr.write_0',h1:'1',t:'c',c1:'((tr.addr == 20) && tr.has_sram_key)'}
+,{n:'2',z:'tr.write_1',h1:'1',t:'c',c1:'-'}
+,{n:'3',z:'(tr.addr == 20)_0',h1:'0',t:'c',c1:'~tr.write'}
+,{n:'4',z:'(tr.addr == 20)_1',h1:'1',t:'c',c1:'(~tr.write && tr.has_sram_key)'}
+,{n:'5',z:'tr.has_sram_key_0',h1:'0',t:'c',c1:'(~tr.write && (tr.addr == 20))'}
+,{n:'6',z:'tr.has_sram_key_1',h1:'1',t:'c',c1:'(~tr.write && (tr.addr == 20))'}
+]}
+],
+c3391:[{dummy:0}
+,{anchor:'cvg3398',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_top_cfg.random_kernel && ~this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.m_top_cfg.random_kernel',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'this.m_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.m_top_cfg.random_kernel_0',h1:'1',t:'c',c1:'-'}
+,{n:'2',z:'this.m_top_cfg.random_kernel_1',h1:'0',t:'c',c1:'~this.m_kernel_ready'}
+,{n:'3',z:'this.m_kernel_ready_0',h1:'0',t:'c',c1:'this.m_top_cfg.random_kernel'}
+,{n:'4',z:'this.m_kernel_ready_1',h1:'0',t:'c',c1:'this.m_top_cfg.random_kernel'}
+]}
+],
+c3644:[{dummy:0}
+,{anchor:'cvg3647',cr:'m',items:[{s:'3',x:'FC',z:'((trial_idx == 0) || this.reset_each_trial)',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(trial_idx == 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'this.reset_each_trial',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(trial_idx == 0)_0',h1:'0',t:'c',c1:'~this.reset_each_trial'}
+,{n:'2',z:'(trial_idx == 0)_1',h1:'0',t:'c',c1:'-'}
+,{n:'3',z:'this.reset_each_trial_0',h1:'0',t:'c',c1:'~(trial_idx == 0)'}
+,{n:'4',z:'this.reset_each_trial_1',h1:'0',t:'c',c1:'~(trial_idx == 0)'}
+]}
+],
+e3652:[{dummy:0}
+,{anchor:'cvg3654',items:[{s:'3',x:'FE',z:'((result.obs_not_exp_count != 0) || (result.exp_not_obs_count != 0))',c:'Y',p:'50.00',d:'0',F:'1'}
+,{}
+,{z:'(result.obs_not_exp_count != 0)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(result.exp_not_obs_count != 0)',c:'g',r:'',i:''}
+,{}
+,{n:'1',z:'(result.obs_not_exp_count != 0)_0',h1:'1',t:'e',c1:'~(result.exp_not_obs_count != 0)'}
+,{n:'2',z:'(result.obs_not_exp_count != 0)_1',h1:'0',t:'e',c1:'-'}
+,{n:'3',z:'(result.exp_not_obs_count != 0)_0',h1:'1',t:'e',c1:'~(result.obs_not_exp_count != 0)'}
+,{n:'4',z:'(result.exp_not_obs_count != 0)_1',h1:'1',t:'e',c1:'~(result.obs_not_exp_count != 0)'}
+]}
+],
+c3723:[{dummy:0}
+,{anchor:'cvg3725',cr:'m',items:[{s:'3',x:'FC',z:'((j >= 0) && (this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp]))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(j >= 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{}
+,{n:'1',z:'(j >= 0)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(j >= 0)_1',h1:'0',t:'c',c1:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])'}
+,{n:'3',z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])_0',h1:'1',t:'c',c1:'(j >= 0)'}
+,{n:'4',z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])_1',h1:'0',t:'c',c1:'(j >= 0)'}
+]}
+],
+c3756:[{dummy:0}
+,{anchor:'cvg3759',cr:'m',items:[{s:'3',x:'FC',z:'(this.sb_reset_each_trial && (this.m_sram_scoreboard != null))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'this.sb_reset_each_trial',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(this.m_sram_scoreboard != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'this.sb_reset_each_trial_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'this.sb_reset_each_trial_1',h1:'0',t:'c',c1:'(this.m_sram_scoreboard != null)'}
+,{n:'3',z:'(this.m_sram_scoreboard != null)_0',h1:'0',t:'c',c1:'this.sb_reset_each_trial'}
+,{n:'4',z:'(this.m_sram_scoreboard != null)_1',h1:'0',t:'c',c1:'this.sb_reset_each_trial'}
+]}
+],
+c3809:[{dummy:0}
+,{anchor:'cvg3813',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_sram_scoreboard != null) && (result.mismatches > this.m_base_mismatch_q_sz))',c:'R',p:'0.00',d:'0',F:'1'}
+,{}
+,{z:'(this.m_sram_scoreboard != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{z:'(result.mismatches > this.m_base_mismatch_q_sz)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
+,{}
+,{n:'1',z:'(this.m_sram_scoreboard != null)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.m_sram_scoreboard != null)_1',h1:'0',t:'c',c1:'(result.mismatches > this.m_base_mismatch_q_sz)'}
+,{n:'3',z:'(result.mismatches > this.m_base_mismatch_q_sz)_0',h1:'0',t:'c',c1:'(this.m_sram_scoreboard != null)'}
+,{n:'4',z:'(result.mismatches > this.m_base_mismatch_q_sz)_1',h1:'0',t:'c',c1:'(this.m_sram_scoreboard != null)'}
+]}
+],
+dummyEnd:0
+};
+processCondExprData(g_data);

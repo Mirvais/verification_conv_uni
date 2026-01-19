@@ -1,0 +1,36 @@
+var g_data = {
+f8:{
+scopes:[{link:'z.htm?f=0&s=8',val:'GEO_LIB.control_unit'}]
+,FSMs:[{dummy:0}
+,{anchor:'cvg67',items:[{c:'G',p:'90.00',z:'curr_state'}
+,{cr:'c',s:'1',z:'RESET',h:'1941',c:'g'}
+,{cr:'c',z:'RESET -> CALC',h:'4',c:'g'}
+,{cr:'c',s:'1',z:'CALC',h:'3359',c:'g'}
+,{cr:'c',z:'CALC -> DISPLAY',h:'4',c:'g'}
+,{cr:'c',z:'CALC -> RESET',h:'3',c:'g'}
+,{cr:'c',s:'1',z:'DISPLAY',h:'5428',c:'g'}
+,{cr:'c',z:'DISPLAY -> CALC',h:'4',c:'g'}
+,{cr:'m',z:'DISPLAY -> RESET',h:'0',c:'r'}
+]}
+
+],
+},
+f60:{
+scopes:[{s:'20',b:'1',val:'tb_top'},{s:'25',b:'1',val:'dut'},{s:'36',b:'1',val:'convolver'},{link:'z.htm?f=0&s=60',val:'fsm'}]
+,FSMs:[{dummy:0}
+,{anchor:'cvg67',items:[{c:'G',p:'90.00',z:'curr_state'}
+,{cr:'c',s:'1',z:'RESET',h:'1941',c:'g'}
+,{cr:'c',z:'RESET -> CALC',h:'4',c:'g'}
+,{cr:'c',s:'1',z:'CALC',h:'3359',c:'g'}
+,{cr:'c',z:'CALC -> DISPLAY',h:'4',c:'g'}
+,{cr:'c',z:'CALC -> RESET',h:'3',c:'g'}
+,{cr:'c',s:'1',z:'DISPLAY',h:'5428',c:'g'}
+,{cr:'c',z:'DISPLAY -> CALC',h:'4',c:'g'}
+,{cr:'m',z:'DISPLAY -> RESET',h:'0',c:'r'}
+]}
+
+],
+},
+dummyEnd:0
+};
+processFsmData(g_data);

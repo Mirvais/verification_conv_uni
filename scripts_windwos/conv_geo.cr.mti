@@ -1,0 +1,145 @@
+D:/VLSI/Modelsimstuff/convolution_geo/tb/direct_test/read_from_file_2.sv {2 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/direct_test/read_from_file_2.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Warning: D:/VLSI/Modelsimstuff/convolution_geo/tb/direct_test/read_from_file_2.sv(4): (vlog-13233) Design unit "read_from_file_2_sv_unit" already exists and will be overwritten. Overwriting SystemVerilog $unit with different source files.
+-- Compiling package read_from_file_2_sv_unit
+
+Top level modules:
+	--none--
+
+} {} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_driver.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_driver.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_driver.svh(18): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_driver.svh(18): Error in class extension specification.
+
+} {3.0 5.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_driver.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_driver.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_driver.svh(17): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_driver.svh(17): Error in class extension specification.
+
+} {3.0 5.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_reset_test.svh {0 {vlog -work work -vopt -sv D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_reset_test.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+Start time: 20:47:57 on Nov 19,2025
+vlog -reportprogress 300 -work work -vopt -sv D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_reset_test.svh 
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_reset_test.svh(1): near "base_test": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_reset_test.svh(1): Error in class extension specification.
+End time: 20:47:57 on Nov 19,2025, Elapsed time: 0:00:00
+
+} {5.0 7.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_agent.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_agent.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_agent.svh(23): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_agent.svh(23): Error in class extension specification.
+
+} {3.0 5.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/rtl/kernel.sv {1 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/rtl/kernel.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module kernel
+
+Top level modules:
+	kernel
+
+} {} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_scoreboard.svh {0 {vlog -work work -vopt -sv D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_scoreboard.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+Start time: 20:47:57 on Nov 19,2025
+vlog -reportprogress 300 -work work -vopt -sv D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_scoreboard.svh 
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_scoreboard.svh(3): (vlog-2163) Macro `uvm_analysis_imp_decl is undefined.
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_scoreboard.svh(3): near "(": syntax error, unexpected '('.
+End time: 20:47:57 on Nov 19,2025, Elapsed time: 0:00:00
+
+} {5.0 7.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_agent.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_agent.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_agent.svh(21): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_agent.svh(21): Error in class extension specification.
+
+} {3.0 5.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/rtl/result_register.sv {1 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/rtl/result_register.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module result_register
+
+Top level modules:
+	result_register
+
+} {} {}} D:/VLSI/Modelsimstuff/convolution_geo/rtl/wrapper_sram.sv {1 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/rtl/wrapper_sram.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module wrapper_sram
+
+Top level modules:
+	wrapper_sram
+
+} {} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_tb_env.svh {0 {vlog -work work -vopt -sv D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_tb_env.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+Start time: 20:47:57 on Nov 19,2025
+vlog -reportprogress 300 -work work -vopt -sv D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_tb_env.svh 
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_tb_env.svh(1): near "uvm_env": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_tb_env.svh(1): Error in class extension specification.
+End time: 20:47:57 on Nov 19,2025, Elapsed time: 0:00:00
+
+} {5.0 7.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/direct_test/tb_geo.sv {2 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/direct_test/tb_geo.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Warning: D:/VLSI/Modelsimstuff/convolution_geo/tb/direct_test/read_from_file_2.sv(4): (vlog-13233) Design unit "tb_geo_sv_unit" already exists and will be overwritten. Overwriting SystemVerilog $unit with different source files.
+-- Compiling package tb_geo_sv_unit
+-- Compiling module tb_geo
+
+Top level modules:
+	tb_geo
+
+} {} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_top_config.svh {0 {vlog -work work -vopt -sv D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_top_config.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+Start time: 20:47:57 on Nov 19,2025
+vlog -reportprogress 300 -work work -vopt -sv D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_top_config.svh 
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_top_config.svh(1): near "uvm_object": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_top_config.svh(1): Error in class extension specification.
+End time: 20:47:58 on Nov 19,2025, Elapsed time: 0:00:01
+
+} {5.0 7.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_config.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_config.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_config.svh(17): near "uvm_object": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_config.svh(17): Error in class extension specification.
+
+} {3.0 5.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/apb_base_test.svh {0 {vlog -work work -vopt -sv {D:\VLSI\Modelsimstuff\convolution_geo\tb\apb_base_test.svh}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+Start time: 20:47:57 on Nov 19,2025
+vlog -reportprogress 300 -work work -vopt -sv D:\VLSI\Modelsimstuff\convolution_geo\tb\apb_base_test.svh 
+** Error: (vlog-13069) D:\VLSI\Modelsimstuff\convolution_geo\tb\apb_base_test.svh(1): near "uvm_test": syntax error, unexpected IDENTIFIER.
+** Error: D:\VLSI\Modelsimstuff\convolution_geo\tb\apb_base_test.svh(1): Error in class extension specification.
+End time: 20:47:57 on Nov 19,2025, Elapsed time: 0:00:00
+
+} {5.0 7.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/rtl/apb_convolver_wrapper.sv {1 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/rtl/apb_convolver_wrapper.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module apb_timer
+
+Top level modules:
+	apb_timer
+
+} {} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_seq_item.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_seq_item.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_seq_item.svh(18): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_seq_item.svh(18): Error in class extension specification.
+
+} {3.0 5.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/rtl/control_signals.sv {1 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/rtl/control_signals.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module control_signals
+
+Top level modules:
+	control_signals
+
+} {} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_config.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_config.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_config.svh(19): near "uvm_object": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_config.svh(19): Error in class extension specification.
+
+} {3.0 5.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_monitor.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_monitor.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_monitor.svh(19): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_monitor.svh(19): Error in class extension specification.
+
+} {3.0 5.0} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_if.sv {1 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/clock_uvc/clock_if.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling interface clock_if
+
+Top level modules:
+	--none--
+
+} {} {}} D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_seq.svh {0 {vlog -work work -vopt -sv -stats=none D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_seq.svh
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+** Error: (vlog-13069) D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_seq.svh(17): near "uvm_sequence": syntax error, unexpected IDENTIFIER.
+** Error: D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_seq.svh(17): Error in class extension specification.
+
+} {3.0 5.0} {}}

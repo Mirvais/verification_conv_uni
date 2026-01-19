@@ -1,0 +1,2 @@
+var g_data = {"name":"D:/VLSI/Modelsimstuff/convolution_geo/tb/uvc/reset_uvc/reset_if.sv","src":"/*==============================================================================\nsimple reset interface\n\nInterface wrapper around the DUT reset\nphysical pin reset_n \nplus a clock.\n==============================================================================*/\n\ninterface reset_if (input logic clk);\n\n    logic reset_n;\n\nendinterface : reset_if\n","lang":"verilog"};
+processSrcData(g_data);

@@ -1,0 +1,10 @@
+-html
+-htmldir
+coverage_reports
+-details
+-assert
+-directive
+-cvg
+-code
+bcefst
+coverage_reports/cov.ucdb

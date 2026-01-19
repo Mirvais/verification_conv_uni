@@ -1,0 +1,166 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/h/dc/s/mi7857mo-s/Desktop/Project
+vST_SPHS_2048x32m8_L
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1768857708
+!i10b 1
+!s100 n;TBXDeMggL7nGGBRM=RW3
+IkD_^J7T<DI_cjRzc:FE_d1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 !s105 SPHS_151013_v_unit
+S1
+R0
+Z5 w1444744305
+Z6 8/h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013.v
+Z7 F/h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013.v
+L0 4717
+Z8 OL;L;10.6_1;65
+r1
+!s85 0
+31
+Z9 !s108 1768857707.000000
+Z10 !s107 /h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013.v|/h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013_tmax.v|/h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013_fm.v|/h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013_emul.v|/h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013_allpins.v|
+Z11 !s90 -work|MEMORY|-sv|-cover|bcesf|-timescale|1ns/1ns|-f|/h/dc/s/mi7857mo-s/Desktop/Project/filelists/tech_libs.f|
+!i113 1
+Z12 !s102 -cover bcesf
+Z13 o-work MEMORY -sv -cover bcesf -timescale 1ns/1ns -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z14 tCvgOpt 0
+n@s@t_@s@p@h@s_2048x32m8_@l
+vST_SPHS_2048x32m8_L_main
+R1
+R2
+!i10b 1
+!s100 3SZhao:UJ2Hj0Ib@k3nbo3
+If02Af]gjI:T>X;=2953AI1
+R3
+R4
+S1
+R0
+R5
+R6
+R7
+L0 3486
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+R14
+n@s@t_@s@p@h@s_2048x32m8_@l_main
+vST_SPHS_2048x32m8_L_OPschlr
+R1
+R2
+!i10b 1
+!s100 ?G89b4RD7KQHJGb=_mDR:0
+IZWGmCO]QMfkT:<39V;<gC3
+R3
+R4
+S1
+R0
+R5
+R6
+R7
+L0 4530
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+R14
+n@s@t_@s@p@h@s_2048x32m8_@l_@o@pschlr
+vST_SPHS_3072x32m8_L
+R1
+R2
+!i10b 1
+!s100 bF`52?7BBSLgRDK>RHBZh1
+InNmamBzeJ@NI10g`cN0ES2
+R3
+R4
+S1
+R0
+R5
+R6
+R7
+L0 2033
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+R14
+n@s@t_@s@p@h@s_3072x32m8_@l
+vST_SPHS_3072x32m8_L_main
+R1
+R2
+!i10b 1
+!s100 ;NQGdJOU3cn7cEXjYYgFb0
+I6<9JQ>=816F5iMgSC6bj:3
+R3
+R4
+S1
+R0
+R5
+R6
+R7
+L0 790
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+R14
+n@s@t_@s@p@h@s_3072x32m8_@l_main
+vST_SPHS_3072x32m8_L_OPschlr
+R1
+R2
+!i10b 1
+!s100 kbaV0H:Ne44`bzXn^9fHD1
+I_m9KBTNW^dn^odR>Y2C2T1
+R3
+R4
+S1
+R0
+R5
+R6
+R7
+L0 1846
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+R14
+n@s@t_@s@p@h@s_3072x32m8_@l_@o@pschlr

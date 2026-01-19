@@ -1,0 +1,251 @@
+#!/bin/bash
+set -euo pipefail
+
+# ======================================================
+# Configurations and folder paths
+# ======================================================
+
+BASE_GEO="$(cd "$(dirname "$0")" && pwd)"
+
+RTL_DIR="$BASE_GEO/rtl"
+TB_DIR="$BASE_GEO/tb"
+LIB_DIR="$BASE_GEO/libs"
+
+TECH_LIBS_PATH="/h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog"
+
+# ======================================================
+# Testbench top
+# ======================================================
+
+TB_TOP="tb_top"
+
+# ======================================================
+# UVM test selection
+# ======================================================
+# TODO: add new test names here
+# TODO: also add the test in apb_tb_pkg.sv
+# test_tr_delays
+# test_reset_signal
+# test_FSM_rst_state
+# test_two_window
+# test_sram_smoke
+# test_sram_sweep_all
+# test_sram_corner_cases
+#
+# To override from terminal:
+#   TEST_OVERRIDE=test_two_window ./run_tb.sh
+
+CURRENT_TEST="test_FSM_rst_state"
+if [[ -n "${TEST_OVERRIDE:-}" ]]; then
+  CURRENT_TEST="$TEST_OVERRIDE"
+fi
+
+echo "Current UVM test: $CURRENT_TEST"
+
+# ======================================================
+# Reproducible seed (override from terminal if desired)
+# ======================================================
+# Override example:
+#   SEED_OVERRIDE=123456 ./run_tb.sh
+
+SEED="$(date +%s)"
+if [[ -n "${SEED_OVERRIDE:-}" ]]; then
+  SEED="$SEED_OVERRIDE"
+fi
+
+echo "Random seed: $SEED"
+
+# ======================================================
+# Optional UVM include (only if your lab env needs it)
+# ======================================================
+# Example:
+#   export UVM_INC=/path/to/uvm/src
+
+UVM_INC_OPT=""
+if [[ -n "${UVM_INC:-}" ]]; then
+  UVM_INC_OPT="+incdir+$UVM_INC"
+fi
+
+# ======================================================
+# GUI / batch selection
+# ======================================================
+# Default:
+#   - GUI if DISPLAY is set
+#   - otherwise batch
+#
+# Force batch:
+#   MODE=batch ./run_tb.sh
+# Force GUI:
+#   MODE=gui   ./run_tb.sh
+
+MODE="${MODE:-auto}"
+if [[ "$MODE" == "auto" ]]; then
+  if [[ -n "${DISPLAY:-}" ]]; then MODE="gui"; else MODE="batch"; fi
+fi
+
+echo "BASE_GEO       = $BASE_GEO"
+echo "TECH_LIBS_PATH = $TECH_LIBS_PATH"
+echo "MODE           = $MODE"
+
+cd "$BASE_GEO"
+
+# ======================================================
+# Library setup
+# ======================================================
+
+mkdir -p "$LIB_DIR" \
+         "$LIB_DIR/GEO_LIB" \
+         "$LIB_DIR/MEMORY" \
+         "$BASE_GEO/filelists" \
+         "$BASE_GEO/coverage_reports" \
+         "$BASE_GEO/logs"
+
+vlib work >/dev/null 2>&1 || true
+
+vlib "$LIB_DIR/GEO_LIB" >/dev/null 2>&1 || true
+vmap GEO_LIB "$LIB_DIR/GEO_LIB"
+
+vlib "$LIB_DIR/MEMORY" >/dev/null 2>&1 || true
+vmap MEMORY "$LIB_DIR/MEMORY"
+
+# ======================================================
+# Tech Libraries
+# ======================================================
+
+TECH_F="$BASE_GEO/filelists/tech_libs.f"
+find "$TECH_LIBS_PATH" -type f \( -name "*.v" -o -name "*.sv" \) | sort > "$TECH_F"
+
+vlog \
+  -work MEMORY \
+  -sv \
+  -cover bcesf \
+  -timescale 1ns/1ns \
+  -f "$TECH_F"
+
+# ======================================================
+# Compile RTL
+# ======================================================
+
+vlog \
+  -work GEO_LIB \
+  -sv \
+  +acc \
+  -cover bcesf \
+  -timescale 1ns/1ns \
+  "$RTL_DIR/control_signals.sv" \
+  "$RTL_DIR/ctrl_unit.sv" \
+  "$RTL_DIR/kernel.sv" \
+  "$RTL_DIR/result_register.sv" \
+  "$RTL_DIR/main_module_c.sv" \
+  "$RTL_DIR/wrapper_sram.sv" \
+  "$RTL_DIR/apb_convolver_wrapper.sv"
+
+# ======================================================
+# Compile Testbench
+# ======================================================
+
+vlog \
+  -work work \
+  -sv \
+  +acc \
+  -cover bcesf \
+  -timescale 1ns/1ns \
+  -L mtiUvm \
+  -L GEO_LIB \
+  -L MEMORY \
+  $UVM_INC_OPT \
+  +incdir+"$TB_DIR" \
+  +incdir+"$TB_DIR/uvc/reset_uvc" \
+  +incdir+"$TB_DIR/uvc/apb_uvc" \
+  +incdir+"$TB_DIR/uvc/main_mod_uvc" \
+  +incdir+"$TB_DIR/uvc/sram_uvc" \
+  +incdir+"$TB_DIR/SRAM_tests" \
+  +incdir+"$TB_DIR/tests" \
+  "$TB_DIR/uvc/reset_uvc/reset_if.sv" \
+  "$TB_DIR/uvc/apb_uvc/apb_if.sv" \
+  "$TB_DIR/uvc/main_mod_uvc/mm_if.sv" \
+  "$TB_DIR/uvc/sram_uvc/sram_if.sv" \
+  "$TB_DIR/apb_tb_pkg.sv" \
+  "$TB_DIR/tb_top.sv"
+
+# ======================================================
+# Run Simulation (streams / waves / onfinish / wlf)
+# ======================================================
+
+WLF_FILE="$BASE_GEO/wave.wlf"
+TS="$(date +%Y%m%d_%H%M)"
+TRANSCRIPT_FILE="$BASE_GEO/logs/transcript_${TS}.log"
+
+# Optional DO files (run if they exist)
+DO_STREAMS=""
+if [[ -f "$BASE_GEO/streams.do" ]]; then
+  DO_STREAMS="do streams.do;"
+fi
+
+DO_WAVES=""
+if [[ "$TB_TOP" == "tb_top" && -f "$BASE_GEO/uvm_geo.do" ]]; then
+  DO_WAVES="do uvm_geo.do;"
+elif [[ "$TB_TOP" == "tb_geo" && -f "$BASE_GEO/apb_geo.do" ]]; then
+  DO_WAVES="do apb_geo.do;"
+fi
+
+# Default wave add (only really useful in GUI)
+ADD_WAVE='add wave -r sim:/tb_top/*;'
+
+# Common Questa commands (your “main script” extras)
+VSIM_DO="
+transcript file {$TRANSCRIPT_FILE};
+onbreak stop;
+onfinish stop;
+onfinish final;
+${DO_WAVES}
+${DO_STREAMS}
+${ADD_WAVE}
+run -all;
+coverage save coverage_reports/cov.ucdb;
+"
+
+# In batch mode, exit at the end
+if [[ "$MODE" == "batch" ]]; then
+  VSIM_DO="${VSIM_DO} quit -f;"
+fi
+
+VSIM_MODE_FLAG="-c"
+if [[ "$MODE" == "gui" ]]; then
+  VSIM_MODE_FLAG="-i"
+fi
+
+vsim \
+  $VSIM_MODE_FLAG \
+  -wlf "$WLF_FILE" \
+  -coverage \
+  -uvmcontrol=all \
+  -sv_seed "$SEED" \
+  -voptargs=+acc \
+  -L GEO_LIB \
+  -L MEMORY \
+  -L mtiUvm \
+  +UVM_NO_RELNOTES \
+  +UVM_VERBOSITY=UVM_HIGH \
+  +UVM_TESTNAME="$CURRENT_TEST" \
+  -do "$VSIM_DO" \
+  work."$TB_TOP"
+
+# ======================================================
+# Generate Coverage Report (HTML)
+# ======================================================
+
+# Old Questa: use -htmldir, no -annotate
+vcover report \
+  -html \
+  -htmldir coverage_reports \
+  -details \
+  -assert \
+  -directive \
+  -cvg \
+  -code bcefst \
+  coverage_reports/cov.ucdb
+
+echo "Transcript: $TRANSCRIPT_FILE"
+echo "WLF:        $WLF_FILE"
+echo "Coverage:   $BASE_GEO/coverage_reports/index.html"

@@ -1,0 +1,7 @@
+var g_db_data = [
+{dummy:0},
+{name:'coverage_tr_waits_inst',f:1,type:6,id:1353,tb:'60',h:'0',m:'60',hp:'0.00%',cov:['0.00%','R'],g:'100.00%',gp:['0.00%','R'],opts:[[],['merge_instance','auto(true)']],hdlPath:':apb_tb_pkg:coverage_component',parent:'1348'},
+{name:'coverage_rst_st_busy_time_inst',f:1,type:6,id:1373,tb:'194',h:'0',m:'194',hp:'0.00%',cov:['0.00%','R'],g:'100.00%',gp:['0.00%','R'],opts:[[],['merge_instance','auto(true)']],hdlPath:':apb_tb_pkg:coverage_component',parent:'1348'},
+{name:'coverage_tr_waits_inst',f:1,type:6,id:2838,tb:'60',h:'0',m:'60',hp:'0.00%',cov:['0.00%','R'],g:'100.00%',gp:['0.00%','R'],opts:[[],['merge_instance','true']],hdlPath:'work.apb_tb_pkg::coverage_component',parent:'2833'},
+{name:'coverage_rst_st_busy_time_inst',f:1,type:6,id:2858,tb:'194',h:'0',m:'194',hp:'0.00%',cov:['0.00%','R'],g:'100.00%',gp:['0.00%','R'],opts:[[],['merge_instance','true']],hdlPath:'work.apb_tb_pkg::coverage_component',parent:'2833'}];
+processConsCovergroupsData(g_db_data);

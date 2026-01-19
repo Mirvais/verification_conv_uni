@@ -1,0 +1,214 @@
+#TODO: all scripts might need to turn to linux versions (ChatGPT)
+
+# ======================================================
+# Configurations and folder paths
+# ======================================================
+do config_script.do
+
+
+# ======================================================
+# Library setup
+# ======================================================
+if {![file exists $LIB_DIR]} { file mkdir $LIB_DIR }
+if {![file exists work]}     { vlib work }
+
+proc ensure_lib {libname dirpath} {
+    if {![file exists $dirpath]} { file mkdir $dirpath }
+    vlib "$dirpath"
+    vmap $libname "$dirpath"
+}
+
+ensure_lib GEO_LIB "$LIB_DIR/GEO_LIB"
+ensure_lib MEMORY  "$LIB_DIR/MEMORY"
+ensure_lib uvm     "$LIB_DIR/uvm"
+ensure_lib UVM_EXT "$LIB_DIR/UVM_EXT"
+
+
+# ======================================================
+# UVM compilation
+# ======================================================
+do uvm_compile.do
+
+# ======================================================
+# Tech Libraries
+# ======================================================
+do LU_libs.do
+
+
+# ======================================================
+# Compile RTL
+# ======================================================
+set rtl_files {
+    control_signals.sv
+    ctrl_unit.sv
+    kernel.sv
+    result_register.sv
+    main_module_c.sv
+    wrapper_sram.sv
+    apb_convolver_wrapper.sv
+}
+
+if {[string equal -nocase $COMPILE_RTL "YES"]} {
+    foreach f $rtl_files {
+        vlog -work GEO_LIB -sv +acc +cover=bcesft -stats=none "$rtl/$f"
+    }
+} else {
+    puts "RTL compile skipped."
+}
+
+
+# ======================================================
+# Compile Testbench
+# ======================================================
+set TB_TOP "tb_top"
+#---------------
+#TODO: new interface added here otherwise no
+set tb_files [list \
+    "$tb/uvc/reset_uvc/reset_if.sv"   \
+    "$tb/uvc/apb_uvc/apb_if.sv"       \
+    "$tb/uvc/main_mod_uvc/mm_if.sv" \
+    "$tb/uvc/sram_uvc/sram_if.sv"     \
+    "$tb/apb_tb_pkg.sv"               \
+    "$tb/tb_top.sv"               \
+]
+#---------------
+vlog \
+    -work work \
+    -sv \
+    +acc \
+    -L uvm \
+    +cover=bcesft \
+    -stats=none \
+    +incdir+$UVM_SRC \
+    +incdir+$QUESTA_UVM_SRC \
+    +incdir+$tb \
+    +incdir+$tb/uvc/reset_uvc \
+    +incdir+$tb/uvc/apb_uvc \
+    +incdir+$tb/uvc/main_mod_uvc \
+    +incdir+$tb/uvc/sram_uvc \
+    +incdir+$tb/SRAM_tests \
+    +incdir+$tb/tests \
+    {*}$tb_files
+#TODO: if you add a folder add it here too
+
+# ======================================================
+# UVM test selection
+# ======================================================    
+# TODO: add new test names here
+# TODO: also add the test in apb_tb_pkg.sv
+# test_tr_delays
+# test_reset_signal 
+# test_FSM_rst_state
+# test_two_window
+# test_sram_smoke
+
+#TODO: to start another test from inside questa again use this instead 
+# done only in the console: 
+# set CURRENT_TEST_OVERRIDE test_tr_delays
+# set CURRENT_TEST_OVERRIDE test_reset_signal
+# set CURRENT_TEST_OVERRIDE test_FSM_rst_state 
+# set CURRENT_TEST_OVERRIDE test_two_window
+# set CURRENT_TEST_OVERRIDE test_sram_smoke
+# set CURRENT_TEST_OVERRIDE test_sram_sweep_all
+# set CURRENT_TEST_OVERRIDE test_sram_corner_cases
+# do 1
+
+#---------------
+# Pick the current test here
+set CURRENT_TEST "test_sram_sweep_all"
+puts "Current UVM test: $CURRENT_TEST"
+#---------------
+# Pick a differnet test from console if needed
+if {[info exists CURRENT_TEST_OVERRIDE]} {
+    set CURRENT_TEST $CURRENT_TEST_OVERRIDE
+}
+
+# ======================================================
+# Reproducible seed (override from console if desired)
+# ======================================================
+
+#  set SEED_OVERRIDE 123456
+set SEED [clock seconds]
+#---------------
+if {[info exists SEED_OVERRIDE]} {
+    set SEED $SEED_OVERRIDE
+}
+puts "Random seed: $SEED"
+
+# ======================================================
+# Libaries Selection for vsim
+# ======================================================
+set vsim_libs [list \
+    -L GEO_LIB \
+    -L MEMORY \
+    -L uvm \
+]
+
+if {[string equal -nocase $USE_UVM_EXT "YES"]} {
+    lappend vsim_libs -L UVM_EXT
+}
+
+# ======================================================
+#  vsim
+# ======================================================
+
+eval vsim \
+    -gui \
+    -stats=none \
+    +UVM_NO_RELNOTES \
+    -uvmcontrol=all \
+    -wlf wave.wlf \
+    -coverage \
+    -sv_seed $SEED \
+    -voptargs=+acc \
+    $vsim_libs \
+    +UVM_TESTNAME=$CURRENT_TEST \
+    work.$TB_TOP
+
+
+# ======================================================
+# Run Simulation
+# ======================================================
+restart -force
+#---------------
+onfinish stop
+#TODO:
+# needed this because sram test continued after "finish", something something timing model
+onbreak stop
+onfinish final
+#---------------
+# Load DO files
+proc run_do {name} {
+    global tb
+    if {[file exists "$name.do"]} {
+        do "$name.do"
+        return
+    }
+}
+switch -- $TB_TOP {
+    "tb_geo"      { run_do apb_geo }
+    "tb_top"      { run_do uvm_geo }
+    default       { puts "No .do associated with $TB_TOP" }
+}
+#---------------
+do streams.do
+#---------------
+run -all
+
+# ======================================================
+# Generate Coverage Report (store in database then html)
+# ======================================================
+
+coverage save coverage_reports/cov.ucdb
+#---------------
+coverage report  -html                  \
+                 -output coverage_reports  \
+                 -annotate              \
+                 -details               \
+                 -assert                \
+                 -directive             \
+                 -cvg                   \
+                 -code bcefst           \
+                 -threshL 50            \
+                 -threshH 90
+puts "after coverage report"

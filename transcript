@@ -1,0 +1,49 @@
+# //  Questa Sim-64
+# //  Version 10.6_1 linux_x86_64 Jan 30 2017
+# //
+# //  Copyright 1991-2017 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim -i -wlf /h/dc/s/mi7857mo-s/Desktop/Project/wave.wlf -coverage -uvmcontrol=all -sv_seed 1768857707 -voptargs="+acc" -L GEO_LIB -L MEMORY -L mtiUvm "+UVM_NO_RELNOTES" "+UVM_VERBOSITY=UVM_HIGH" "+UVM_TESTNAME=test_FSM_rst_state" -do "
+# transcript file {/h/dc/s/mi7857mo-s/Desktop/Project/logs/transcript_20260119_2221.log};
+# onbreak stop;
+# onfinish stop;
+# onfinish final;
+# do uvm_geo.do;
+# do streams.do;
+# add wave -r sim:/tb_top/*;
+# run -all;
+# coverage save coverage_reports/cov.ucdb;
+# " work.tb_top 
+# Start time: 22:21:51 on Jan 19,2026
+# ** Warning: (vsim-8891) All optimizations are turned off because the -novopt switch is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features please see the User's Manual section on Preserving Object Visibility with vopt.
+# Loading sv_std.std
+# Loading work.reset_if
+# Loading work.sram_if
+# Loading mtiUvm.uvm_pkg
+# Loading work.apb_tb_pkg
+# Loading work.mm_if
+# Loading work.tb_top
+# Loading work.apb_if
+# Loading GEO_LIB.apb_timer
+# Loading GEO_LIB.main_module_c
+# Loading GEO_LIB.kernel
+# Loading GEO_LIB.control_signals
+# Loading GEO_LIB.control_unit
+# Loading GEO_LIB.result_register
+# Loading GEO_LIB.wrapper_sram
+# Loading MEMORY.ST_SPHS_2048x32m8_L
+# Loading MEMORY.ST_SPHS_2048x32m8_L_main
+# Loading MEMORY.ST_SPHS_2048x32m8_L_OPschlr
+# Loading mtiUvm.questa_uvm_pkg
+# Loading /usr/local-eit/cad2/mentor/ams171/questasim/v10.6_1/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# 
+# transcript file {/h/dc/s/mi7857mo-s/Desktop/Project/logs/transcript_20260119_2221.log}
