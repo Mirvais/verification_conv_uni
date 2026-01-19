@@ -7,7 +7,28 @@ sram path can be used directly in scripts
 
 
 
-Github:
+Github from terminal directly:
+
+cd Desktop/Project
+
+github/settings/Developer Settings/Personal Access Token/fine grained/generate/select_repo/
+
+Permissions:
+actions/contents/pull/work flow
+all set to read and write both
+
+then use your key as password when pushing
+
+
+
+
+
+
+
+
+
+
+
 
 download vscode:
 https://code.visualstudio.com/
