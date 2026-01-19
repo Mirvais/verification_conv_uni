@@ -29,7 +29,6 @@ git add -A
 
 git commit -m "update"
 
-git remote add origin https://github.com/Mirvais/verification_conv_uni.git
 
 git push -u origin main
 
