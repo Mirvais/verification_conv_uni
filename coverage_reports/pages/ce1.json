@@ -187,8 +187,8 @@ c25:[{dummy:0}
 ,{n:'6',z:'PWRITE_1',h1:'0',t:'c',c1:'(PSEL && PENABLE)'}
 ]}
 ],
-c1082:[{dummy:0}
-,{anchor:'cvg1088',cr:'m',items:[{s:'3',x:'FC',z:'(~this.prev_addr_valid || (vif.ADDR != this.prev_addr))',c:'R',p:'0.00',d:'0',F:'1'}
+c1083:[{dummy:0}
+,{anchor:'cvg1089',cr:'m',items:[{s:'3',x:'FC',z:'(~this.prev_addr_valid || (vif.ADDR != this.prev_addr))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.prev_addr_valid',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(vif.ADDR != this.prev_addr)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -198,7 +198,7 @@ c1082:[{dummy:0}
 ,{n:'3',z:'(vif.ADDR != this.prev_addr)_0',h1:'0',t:'c',c1:'this.prev_addr_valid'}
 ,{n:'4',z:'(vif.ADDR != this.prev_addr)_1',h1:'0',t:'c',c1:'this.prev_addr_valid'}
 ]}
-,{anchor:'cvg1090',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg != null) && this.m_cfg.mm_monitor_has_tr_print)',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1091',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg != null) && this.m_cfg.mm_monitor_has_tr_print)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(this.m_cfg != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_cfg.mm_monitor_has_tr_print',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -209,8 +209,8 @@ c1082:[{dummy:0}
 ,{n:'4',z:'this.m_cfg.mm_monitor_has_tr_print_1',h1:'0',t:'c',c1:'(this.m_cfg != null)'}
 ]}
 ],
-e1262:[{dummy:0}
-,{anchor:'cvg1269',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 12))',c:'R',p:'0.00',d:'0',F:'1'}
+e1263:[{dummy:0}
+,{anchor:'cvg1270',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 12))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.addr == 12)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -220,7 +220,7 @@ e1262:[{dummy:0}
 ,{n:'3',z:'(this.addr == 12)_0',h1:'0',t:'e',c1:'this.write'}
 ,{n:'4',z:'(this.addr == 12)_1',h1:'0',t:'e',c1:'this.write'}
 ]}
-,{anchor:'cvg1271',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && this.addr inside {0,4,8})',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1272',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && this.addr inside {0,4,8})',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.addr inside {0,4,8})',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -230,7 +230,7 @@ e1262:[{dummy:0}
 ,{n:'3',z:'(this.addr inside {0,4,8})_0',h1:'0',t:'e',c1:'this.write'}
 ,{n:'4',z:'(this.addr inside {0,4,8})_1',h1:'0',t:'e',c1:'this.write'}
 ]}
-,{anchor:'cvg1273',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 16))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1274',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 16))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.addr == 16)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -240,7 +240,7 @@ e1262:[{dummy:0}
 ,{n:'3',z:'(this.addr == 16)_0',h1:'0',t:'e',c1:'this.write'}
 ,{n:'4',z:'(this.addr == 16)_1',h1:'0',t:'e',c1:'this.write'}
 ]}
-,{anchor:'cvg1275',cr:'m',items:[{s:'3',x:'FE',z:'(~this.write && (this.addr == 20))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1276',cr:'m',items:[{s:'3',x:'FE',z:'(~this.write && (this.addr == 20))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.addr == 20)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -251,8 +251,8 @@ e1262:[{dummy:0}
 ,{n:'4',z:'(this.addr == 20)_1',h1:'0',t:'e',c1:'~this.write'}
 ]}
 ],
-c1288:[{dummy:0}
-,{anchor:'cvg1295',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_apb_config != null) && this.m_apb_config.apb_has_print_transactions)',c:'R',p:'0.00',d:'0',F:'1'}
+c1289:[{dummy:0}
+,{anchor:'cvg1296',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_apb_config != null) && this.m_apb_config.apb_has_print_transactions)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(this.m_apb_config != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_apb_config.apb_has_print_transactions',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -263,8 +263,8 @@ c1288:[{dummy:0}
 ,{n:'4',z:'this.m_apb_config.apb_has_print_transactions_1',h1:'0',t:'c',c1:'(this.m_apb_config != null)'}
 ]}
 ],
-c1458:[{dummy:0}
-,{anchor:'cvg1461',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_sram_cfg.has_ready && this.m_sram_cfg.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+c1459:[{dummy:0}
+,{anchor:'cvg1462',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_sram_cfg.has_ready && this.m_sram_cfg.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.m_sram_cfg.has_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_sram_cfg.gate_reads_with_ready',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -275,8 +275,8 @@ c1458:[{dummy:0}
 ,{n:'4',z:'this.m_sram_cfg.gate_reads_with_ready_1',h1:'0',t:'c',c1:'this.m_sram_cfg.has_ready'}
 ]}
 ],
-c1476:[{dummy:0}
-,{anchor:'cvg1481',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_config.has_ready && this.m_config.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+c1477:[{dummy:0}
+,{anchor:'cvg1482',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_config.has_ready && this.m_config.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.m_config.has_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_config.gate_reads_with_ready',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -286,7 +286,7 @@ c1476:[{dummy:0}
 ,{n:'3',z:'this.m_config.gate_reads_with_ready_0',h1:'1',t:'c',c1:'this.m_config.has_ready'}
 ,{n:'4',z:'this.m_config.gate_reads_with_ready_1',h1:'0',t:'c',c1:'this.m_config.has_ready'}
 ]}
-,{anchor:'cvg1483',cr:'c',items:[{s:'3',x:'FC',z:'(have_last && (m_config.m_vif.cb_mon.ADDR === last_addr))',c:'G',p:'100.00',d:'0',F:'1'}
+,{anchor:'cvg1484',cr:'c',items:[{s:'3',x:'FC',z:'(have_last && (m_config.m_vif.cb_mon.ADDR === last_addr))',c:'G',p:'100.00',d:'0',F:'1'}
 ,{}
 ,{z:'have_last',c:'g',r:'',i:''}
 ,{z:'(m_config.m_vif.cb_mon.ADDR === last_addr)',c:'g',r:'',i:''}
@@ -297,8 +297,8 @@ c1476:[{dummy:0}
 ,{n:'4',z:'(m_config.m_vif.cb_mon.ADDR === last_addr)_1',h1:'1',t:'c',c1:'have_last'}
 ]}
 ],
-c1578:[{dummy:0}
-,{anchor:'cvg1583',cr:'m',items:[{s:'3',x:'FC',z:'(this.fixed_write_values && (size(this.fixed_inputs) != this.num_writes))',c:'R',p:'0.00',d:'0',F:'1'}
+c1579:[{dummy:0}
+,{anchor:'cvg1584',cr:'m',items:[{s:'3',x:'FC',z:'(this.fixed_write_values && (size(this.fixed_inputs) != this.num_writes))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.fixed_write_values',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
 ,{z:'(size(this.fixed_inputs) != this.num_writes)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -309,8 +309,8 @@ c1578:[{dummy:0}
 ,{n:'4',z:'(size(this.fixed_inputs) != this.num_writes)_1',h1:'0',t:'c',c1:'this.fixed_write_values'}
 ]}
 ],
-c1584:[{dummy:0}
-,{anchor:'cvg1591',cr:'m',items:[{s:'3',x:'FC',z:'(this.skip_odd && this.skip_even)',c:'R',p:'0.00',d:'0',F:'1'}
+c1585:[{dummy:0}
+,{anchor:'cvg1592',cr:'m',items:[{s:'3',x:'FC',z:'(this.skip_odd && this.skip_even)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.skip_odd',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
 ,{z:'this.skip_even',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -321,8 +321,8 @@ c1584:[{dummy:0}
 ,{n:'4',z:'this.skip_even_1',h1:'0',t:'c',c1:'this.skip_odd'}
 ]}
 ],
-c1651:[{dummy:0}
-,{anchor:'cvg1659',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg == null) || (this.m_cfg.m_vif == null))',c:'R',p:'0.00',d:'0',F:'1'}
+c1652:[{dummy:0}
+,{anchor:'cvg1660',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg == null) || (this.m_cfg.m_vif == null))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(this.m_cfg == null)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
 ,{z:'(this.m_cfg.m_vif == null)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -333,8 +333,8 @@ c1651:[{dummy:0}
 ,{n:'4',z:'(this.m_cfg.m_vif == null)_1',h1:'0',t:'c',c1:'~(this.m_cfg == null)'}
 ]}
 ],
-e1694:[{dummy:0}
-,{anchor:'cvg1697',cr:'m',items:[{s:'5',x:'FE',z:'(this.random_kernel? this.random_kernel_ready: this.golden_loaded)',c:'R',p:'0.00',d:'0',F:'2'}
+e1695:[{dummy:0}
+,{anchor:'cvg1698',cr:'m',items:[{s:'5',x:'FE',z:'(this.random_kernel? this.random_kernel_ready: this.golden_loaded)',c:'R',p:'0.00',d:'0',F:'2'}
 ,{}
 ,{z:'this.random_kernel',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\' for different outputs'}
 ,{z:'this.random_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\' for different outputs'}
@@ -348,8 +348,8 @@ e1694:[{dummy:0}
 ,{n:'6',z:'this.golden_loaded_1',t:'e',h1:'0',h2:'0',c1:'~this.random_kernel',c2:'~this.random_kernel'}
 ]}
 ],
-c1714:[{dummy:0}
-,{anchor:'cvg1723',cr:'m',items:[{s:'3',x:'FC',z:'((size(ker_q) < 9) || (size(win1_q) < 9) || (size(win2_q) < 9))',c:'R',p:'0.00',d:'0',F:'1'}
+c1715:[{dummy:0}
+,{anchor:'cvg1724',cr:'m',items:[{s:'3',x:'FC',z:'((size(ker_q) < 9) || (size(win1_q) < 9) || (size(win2_q) < 9))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(size(ker_q) < 9)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(size(win1_q) < 9)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -363,8 +363,8 @@ c1714:[{dummy:0}
 ,{n:'6',z:'(size(win2_q) < 9)_1',h1:'0',t:'c',c1:'(~(size(ker_q) < 9) && ~(size(win1_q) < 9))'}
 ]}
 ],
-c1731:[{dummy:0}
-,{anchor:'cvg1867',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+c1732:[{dummy:0}
+,{anchor:'cvg1868',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -374,7 +374,7 @@ c1731:[{dummy:0}
 ,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ]}
-,{anchor:'cvg1869',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1870',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -384,7 +384,7 @@ c1731:[{dummy:0}
 ,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ]}
-,{anchor:'cvg1871',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1872',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -394,7 +394,7 @@ c1731:[{dummy:0}
 ,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ]}
-,{anchor:'cvg1873',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1874',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -405,8 +405,8 @@ c1731:[{dummy:0}
 ,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ]}
 ],
-c1916:[{dummy:0}
-,{anchor:'cvg1925',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_have_wa && this.m_have_wb && this.m_have_wc)',c:'R',p:'0.00',d:'0',F:'1'}
+c1917:[{dummy:0}
+,{anchor:'cvg1926',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_have_wa && this.m_have_wb && this.m_have_wc)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.m_have_wa',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_have_wb',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -419,7 +419,7 @@ c1916:[{dummy:0}
 ,{n:'5',z:'this.m_have_wc_0',h1:'0',t:'c',c1:'(this.m_have_wa && this.m_have_wb)'}
 ,{n:'6',z:'this.m_have_wc_1',h1:'0',t:'c',c1:'(this.m_have_wa && this.m_have_wb)'}
 ]}
-,{anchor:'cvg1927',cr:'m',items:[{s:'3',x:'FC',z:'(~old_ready && this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1928',cr:'m',items:[{s:'3',x:'FC',z:'(~old_ready && this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'old_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -430,8 +430,8 @@ c1916:[{dummy:0}
 ,{n:'4',z:'this.m_kernel_ready_1',h1:'0',t:'c',c1:'~old_ready'}
 ]}
 ],
-c1937:[{dummy:0}
-,{anchor:'cvg1941',cr:'m',items:[{s:'3',x:'FC',z:'(tr.write && (tr.addr == 12))',c:'R',p:'0.00',d:'0',F:'1'}
+c1938:[{dummy:0}
+,{anchor:'cvg1942',cr:'m',items:[{s:'3',x:'FC',z:'(tr.write && (tr.addr == 12))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'tr.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(tr.addr == 12)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -441,7 +441,7 @@ c1937:[{dummy:0}
 ,{n:'3',z:'(tr.addr == 12)_0',h1:'0',t:'c',c1:'tr.write'}
 ,{n:'4',z:'(tr.addr == 12)_1',h1:'0',t:'c',c1:'tr.write'}
 ]}
-,{anchor:'cvg1943',cr:'m',items:[{s:'3',x:'FC',z:'(~tr.write && (tr.addr == 20) && tr.has_sram_key)',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg1944',cr:'m',items:[{s:'3',x:'FC',z:'(~tr.write && (tr.addr == 20) && tr.has_sram_key)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'tr.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(tr.addr == 20)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -455,8 +455,8 @@ c1937:[{dummy:0}
 ,{n:'6',z:'tr.has_sram_key_1',h1:'0',t:'c',c1:'(~tr.write && (tr.addr == 20))'}
 ]}
 ],
-c1944:[{dummy:0}
-,{anchor:'cvg1951',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_top_cfg.random_kernel && ~this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+c1945:[{dummy:0}
+,{anchor:'cvg1952',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_top_cfg.random_kernel && ~this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.m_top_cfg.random_kernel',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -467,8 +467,8 @@ c1944:[{dummy:0}
 ,{n:'4',z:'this.m_kernel_ready_1',h1:'0',t:'c',c1:'this.m_top_cfg.random_kernel'}
 ]}
 ],
-c2197:[{dummy:0}
-,{anchor:'cvg2200',cr:'m',items:[{s:'3',x:'FC',z:'((trial_idx == 0) || this.reset_each_trial)',c:'R',p:'0.00',d:'0',F:'1'}
+c2198:[{dummy:0}
+,{anchor:'cvg2201',cr:'m',items:[{s:'3',x:'FC',z:'((trial_idx == 0) || this.reset_each_trial)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(trial_idx == 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.reset_each_trial',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -479,8 +479,8 @@ c2197:[{dummy:0}
 ,{n:'4',z:'this.reset_each_trial_1',h1:'0',t:'c',c1:'~(trial_idx == 0)'}
 ]}
 ],
-e2205:[{dummy:0}
-,{anchor:'cvg2207',cr:'m',items:[{s:'3',x:'FE',z:'((result.obs_not_exp_count != 0) || (result.exp_not_obs_count != 0))',c:'R',p:'0.00',d:'0',F:'1'}
+e2206:[{dummy:0}
+,{anchor:'cvg2208',cr:'m',items:[{s:'3',x:'FE',z:'((result.obs_not_exp_count != 0) || (result.exp_not_obs_count != 0))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(result.obs_not_exp_count != 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(result.exp_not_obs_count != 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -491,8 +491,8 @@ e2205:[{dummy:0}
 ,{n:'4',z:'(result.exp_not_obs_count != 0)_1',h1:'0',t:'e',c1:'~(result.obs_not_exp_count != 0)'}
 ]}
 ],
-c2276:[{dummy:0}
-,{anchor:'cvg2278',cr:'m',items:[{s:'3',x:'FC',z:'((j >= 0) && (this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp]))',c:'R',p:'0.00',d:'0',F:'1'}
+c2277:[{dummy:0}
+,{anchor:'cvg2279',cr:'m',items:[{s:'3',x:'FC',z:'((j >= 0) && (this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp]))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(j >= 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -503,8 +503,8 @@ c2276:[{dummy:0}
 ,{n:'4',z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])_1',h1:'0',t:'c',c1:'(j >= 0)'}
 ]}
 ],
-c2311:[{dummy:0}
-,{anchor:'cvg2314',cr:'m',items:[{s:'3',x:'FC',z:'(this.sb_reset_each_trial && (this.m_sram_scoreboard != null))',c:'R',p:'0.00',d:'0',F:'1'}
+c2314:[{dummy:0}
+,{anchor:'cvg2317',cr:'m',items:[{s:'3',x:'FC',z:'(this.sb_reset_each_trial && (this.m_sram_scoreboard != null))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.sb_reset_each_trial',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
 ,{z:'(this.m_sram_scoreboard != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -515,8 +515,8 @@ c2311:[{dummy:0}
 ,{n:'4',z:'(this.m_sram_scoreboard != null)_1',h1:'0',t:'c',c1:'this.sb_reset_each_trial'}
 ]}
 ],
-c2366:[{dummy:0}
-,{anchor:'cvg2370',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_sram_scoreboard != null) && (result.mismatches > this.m_base_mismatch_q_sz))',c:'R',p:'0.00',d:'0',F:'1'}
+c2370:[{dummy:0}
+,{anchor:'cvg2374',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_sram_scoreboard != null) && (result.mismatches > this.m_base_mismatch_q_sz))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(this.m_sram_scoreboard != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(result.mismatches > this.m_base_mismatch_q_sz)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -527,8 +527,8 @@ c2366:[{dummy:0}
 ,{n:'4',z:'(result.mismatches > this.m_base_mismatch_q_sz)_1',h1:'0',t:'c',c1:'(this.m_sram_scoreboard != null)'}
 ]}
 ],
-c2604:[{dummy:0}
-,{anchor:'cvg2610',cr:'m',items:[{s:'3',x:'FC',z:'(~this.prev_addr_valid || (vif.ADDR != this.prev_addr))',c:'R',p:'0.00',d:'0',F:'1'}
+c2626:[{dummy:0}
+,{anchor:'cvg2632',cr:'m',items:[{s:'3',x:'FC',z:'(~this.prev_addr_valid || (vif.ADDR != this.prev_addr))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.prev_addr_valid',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(vif.ADDR != this.prev_addr)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -538,7 +538,7 @@ c2604:[{dummy:0}
 ,{n:'3',z:'(vif.ADDR != this.prev_addr)_0',h1:'0',t:'c',c1:'this.prev_addr_valid'}
 ,{n:'4',z:'(vif.ADDR != this.prev_addr)_1',h1:'0',t:'c',c1:'this.prev_addr_valid'}
 ]}
-,{anchor:'cvg2612',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg != null) && this.m_cfg.mm_monitor_has_tr_print)',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg2634',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg != null) && this.m_cfg.mm_monitor_has_tr_print)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(this.m_cfg != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_cfg.mm_monitor_has_tr_print',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -549,8 +549,8 @@ c2604:[{dummy:0}
 ,{n:'4',z:'this.m_cfg.mm_monitor_has_tr_print_1',h1:'0',t:'c',c1:'(this.m_cfg != null)'}
 ]}
 ],
-e2784:[{dummy:0}
-,{anchor:'cvg2791',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 12))',c:'R',p:'0.00',d:'0',F:'1'}
+e2806:[{dummy:0}
+,{anchor:'cvg2813',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 12))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.addr == 12)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -560,7 +560,7 @@ e2784:[{dummy:0}
 ,{n:'3',z:'(this.addr == 12)_0',h1:'0',t:'e',c1:'this.write'}
 ,{n:'4',z:'(this.addr == 12)_1',h1:'0',t:'e',c1:'this.write'}
 ]}
-,{anchor:'cvg2793',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && this.addr inside {0,4,8})',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg2815',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && this.addr inside {0,4,8})',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.addr inside {0,4,8})',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -570,7 +570,7 @@ e2784:[{dummy:0}
 ,{n:'3',z:'(this.addr inside {0,4,8})_0',h1:'0',t:'e',c1:'this.write'}
 ,{n:'4',z:'(this.addr inside {0,4,8})_1',h1:'0',t:'e',c1:'this.write'}
 ]}
-,{anchor:'cvg2795',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 16))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg2817',cr:'m',items:[{s:'3',x:'FE',z:'(this.write && (this.addr == 16))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.addr == 16)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -580,7 +580,7 @@ e2784:[{dummy:0}
 ,{n:'3',z:'(this.addr == 16)_0',h1:'0',t:'e',c1:'this.write'}
 ,{n:'4',z:'(this.addr == 16)_1',h1:'0',t:'e',c1:'this.write'}
 ]}
-,{anchor:'cvg2797',cr:'m',items:[{s:'3',x:'FE',z:'(~this.write && (this.addr == 20))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg2819',cr:'m',items:[{s:'3',x:'FE',z:'(~this.write && (this.addr == 20))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.addr == 20)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -591,8 +591,8 @@ e2784:[{dummy:0}
 ,{n:'4',z:'(this.addr == 20)_1',h1:'0',t:'e',c1:'~this.write'}
 ]}
 ],
-c2810:[{dummy:0}
-,{anchor:'cvg2817',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_apb_config != null) && this.m_apb_config.apb_has_print_transactions)',c:'R',p:'0.00',d:'0',F:'1'}
+c2832:[{dummy:0}
+,{anchor:'cvg2839',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_apb_config != null) && this.m_apb_config.apb_has_print_transactions)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(this.m_apb_config != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_apb_config.apb_has_print_transactions',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -603,8 +603,8 @@ c2810:[{dummy:0}
 ,{n:'4',z:'this.m_apb_config.apb_has_print_transactions_1',h1:'0',t:'c',c1:'(this.m_apb_config != null)'}
 ]}
 ],
-c2980:[{dummy:0}
-,{anchor:'cvg2983',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_sram_cfg.has_ready && this.m_sram_cfg.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+c3002:[{dummy:0}
+,{anchor:'cvg3005',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_sram_cfg.has_ready && this.m_sram_cfg.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.m_sram_cfg.has_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_sram_cfg.gate_reads_with_ready',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -615,8 +615,8 @@ c2980:[{dummy:0}
 ,{n:'4',z:'this.m_sram_cfg.gate_reads_with_ready_1',h1:'0',t:'c',c1:'this.m_sram_cfg.has_ready'}
 ]}
 ],
-c2998:[{dummy:0}
-,{anchor:'cvg3003',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_config.has_ready && this.m_config.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+c3020:[{dummy:0}
+,{anchor:'cvg3025',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_config.has_ready && this.m_config.gate_reads_with_ready)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.m_config.has_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_config.gate_reads_with_ready',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -626,7 +626,7 @@ c2998:[{dummy:0}
 ,{n:'3',z:'this.m_config.gate_reads_with_ready_0',h1:'1',t:'c',c1:'this.m_config.has_ready'}
 ,{n:'4',z:'this.m_config.gate_reads_with_ready_1',h1:'0',t:'c',c1:'this.m_config.has_ready'}
 ]}
-,{anchor:'cvg3005',cr:'c',items:[{s:'3',x:'FC',z:'(have_last && (m_config.m_vif.cb_mon.ADDR === last_addr))',c:'G',p:'100.00',d:'0',F:'1'}
+,{anchor:'cvg3027',cr:'c',items:[{s:'3',x:'FC',z:'(have_last && (m_config.m_vif.cb_mon.ADDR === last_addr))',c:'G',p:'100.00',d:'0',F:'1'}
 ,{}
 ,{z:'have_last',c:'g',r:'',i:''}
 ,{z:'(m_config.m_vif.cb_mon.ADDR === last_addr)',c:'g',r:'',i:''}
@@ -637,8 +637,8 @@ c2998:[{dummy:0}
 ,{n:'4',z:'(m_config.m_vif.cb_mon.ADDR === last_addr)_1',h1:'1',t:'c',c1:'have_last'}
 ]}
 ],
-c3100:[{dummy:0}
-,{anchor:'cvg3105',cr:'m',items:[{s:'3',x:'FC',z:'(this.fixed_write_values && (size(this.fixed_inputs) != this.num_writes))',c:'R',p:'0.00',d:'0',F:'1'}
+c3122:[{dummy:0}
+,{anchor:'cvg3127',cr:'m',items:[{s:'3',x:'FC',z:'(this.fixed_write_values && (size(this.fixed_inputs) != this.num_writes))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.fixed_write_values',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
 ,{z:'(size(this.fixed_inputs) != this.num_writes)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -649,8 +649,8 @@ c3100:[{dummy:0}
 ,{n:'4',z:'(size(this.fixed_inputs) != this.num_writes)_1',h1:'0',t:'c',c1:'this.fixed_write_values'}
 ]}
 ],
-c3106:[{dummy:0}
-,{anchor:'cvg3113',cr:'m',items:[{s:'3',x:'FC',z:'(this.skip_odd && this.skip_even)',c:'R',p:'0.00',d:'0',F:'1'}
+c3128:[{dummy:0}
+,{anchor:'cvg3135',cr:'m',items:[{s:'3',x:'FC',z:'(this.skip_odd && this.skip_even)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.skip_odd',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
 ,{z:'this.skip_even',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -661,8 +661,8 @@ c3106:[{dummy:0}
 ,{n:'4',z:'this.skip_even_1',h1:'0',t:'c',c1:'this.skip_odd'}
 ]}
 ],
-c3173:[{dummy:0}
-,{anchor:'cvg3181',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg == null) || (this.m_cfg.m_vif == null))',c:'R',p:'0.00',d:'0',F:'1'}
+c3195:[{dummy:0}
+,{anchor:'cvg3203',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_cfg == null) || (this.m_cfg.m_vif == null))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(this.m_cfg == null)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
 ,{z:'(this.m_cfg.m_vif == null)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
@@ -673,8 +673,8 @@ c3173:[{dummy:0}
 ,{n:'4',z:'(this.m_cfg.m_vif == null)_1',h1:'0',t:'c',c1:'~(this.m_cfg == null)'}
 ]}
 ],
-e3216:[{dummy:0}
-,{anchor:'cvg3219',cr:'m',items:[{s:'5',x:'FE',z:'(this.random_kernel? this.random_kernel_ready: this.golden_loaded)',c:'R',p:'0.00',d:'0',F:'2'}
+e3238:[{dummy:0}
+,{anchor:'cvg3241',cr:'m',items:[{s:'5',x:'FE',z:'(this.random_kernel? this.random_kernel_ready: this.golden_loaded)',c:'R',p:'0.00',d:'0',F:'2'}
 ,{}
 ,{z:'this.random_kernel',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\' for different outputs'}
 ,{z:'this.random_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\' for different outputs'}
@@ -688,8 +688,8 @@ e3216:[{dummy:0}
 ,{n:'6',z:'this.golden_loaded_1',t:'e',h1:'0',h2:'0',c1:'~this.random_kernel',c2:'~this.random_kernel'}
 ]}
 ],
-c3236:[{dummy:0}
-,{anchor:'cvg3245',cr:'m',items:[{s:'3',x:'FC',z:'((size(ker_q) < 9) || (size(win1_q) < 9) || (size(win2_q) < 9))',c:'R',p:'0.00',d:'0',F:'1'}
+c3258:[{dummy:0}
+,{anchor:'cvg3267',cr:'m',items:[{s:'3',x:'FC',z:'((size(ker_q) < 9) || (size(win1_q) < 9) || (size(win2_q) < 9))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(size(ker_q) < 9)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(size(win1_q) < 9)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -703,8 +703,8 @@ c3236:[{dummy:0}
 ,{n:'6',z:'(size(win2_q) < 9)_1',h1:'0',t:'c',c1:'(~(size(ker_q) < 9) && ~(size(win1_q) < 9))'}
 ]}
 ],
-c3253:[{dummy:0}
-,{anchor:'cvg3389',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+c3275:[{dummy:0}
+,{anchor:'cvg3411',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -714,7 +714,7 @@ c3253:[{dummy:0}
 ,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ]}
-,{anchor:'cvg3391',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg3413',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -724,7 +724,7 @@ c3253:[{dummy:0}
 ,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ]}
-,{anchor:'cvg3393',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg3415',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -734,7 +734,7 @@ c3253:[{dummy:0}
 ,{n:'3',z:'(str__[cnt] == 42)_0',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ]}
-,{anchor:'cvg3395',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg3417',cr:'m',items:[{s:'3',x:'FC',z:'((str__[cnt] == 46) || (str__[cnt] == 42))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(str__[cnt] == 46)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(str__[cnt] == 42)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -745,8 +745,8 @@ c3253:[{dummy:0}
 ,{n:'4',z:'(str__[cnt] == 42)_1',h1:'0',t:'c',c1:'~(str__[cnt] == 46)'}
 ]}
 ],
-c3438:[{dummy:0}
-,{anchor:'cvg3447',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_have_wa && this.m_have_wb && this.m_have_wc)',c:'R',p:'0.00',d:'0',F:'1'}
+c3460:[{dummy:0}
+,{anchor:'cvg3469',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_have_wa && this.m_have_wb && this.m_have_wc)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.m_have_wa',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_have_wb',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -759,7 +759,7 @@ c3438:[{dummy:0}
 ,{n:'5',z:'this.m_have_wc_0',h1:'0',t:'c',c1:'(this.m_have_wa && this.m_have_wb)'}
 ,{n:'6',z:'this.m_have_wc_1',h1:'0',t:'c',c1:'(this.m_have_wa && this.m_have_wb)'}
 ]}
-,{anchor:'cvg3449',cr:'m',items:[{s:'3',x:'FC',z:'(~old_ready && this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg3471',cr:'m',items:[{s:'3',x:'FC',z:'(~old_ready && this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'old_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -770,8 +770,8 @@ c3438:[{dummy:0}
 ,{n:'4',z:'this.m_kernel_ready_1',h1:'0',t:'c',c1:'~old_ready'}
 ]}
 ],
-c3459:[{dummy:0}
-,{anchor:'cvg3463',cr:'m',items:[{s:'3',x:'FC',z:'(tr.write && (tr.addr == 12))',c:'R',p:'0.00',d:'0',F:'1'}
+c3481:[{dummy:0}
+,{anchor:'cvg3485',cr:'m',items:[{s:'3',x:'FC',z:'(tr.write && (tr.addr == 12))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'tr.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(tr.addr == 12)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -781,7 +781,7 @@ c3459:[{dummy:0}
 ,{n:'3',z:'(tr.addr == 12)_0',h1:'0',t:'c',c1:'tr.write'}
 ,{n:'4',z:'(tr.addr == 12)_1',h1:'0',t:'c',c1:'tr.write'}
 ]}
-,{anchor:'cvg3465',cr:'m',items:[{s:'3',x:'FC',z:'(~tr.write && (tr.addr == 20) && tr.has_sram_key)',c:'R',p:'0.00',d:'0',F:'1'}
+,{anchor:'cvg3487',cr:'m',items:[{s:'3',x:'FC',z:'(~tr.write && (tr.addr == 20) && tr.has_sram_key)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'tr.write',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(tr.addr == 20)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -795,8 +795,8 @@ c3459:[{dummy:0}
 ,{n:'6',z:'tr.has_sram_key_1',h1:'0',t:'c',c1:'(~tr.write && (tr.addr == 20))'}
 ]}
 ],
-c3466:[{dummy:0}
-,{anchor:'cvg3473',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_top_cfg.random_kernel && ~this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
+c3488:[{dummy:0}
+,{anchor:'cvg3495',cr:'m',items:[{s:'3',x:'FC',z:'(this.m_top_cfg.random_kernel && ~this.m_kernel_ready)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.m_top_cfg.random_kernel',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.m_kernel_ready',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -807,8 +807,8 @@ c3466:[{dummy:0}
 ,{n:'4',z:'this.m_kernel_ready_1',h1:'0',t:'c',c1:'this.m_top_cfg.random_kernel'}
 ]}
 ],
-c3719:[{dummy:0}
-,{anchor:'cvg3722',cr:'m',items:[{s:'3',x:'FC',z:'((trial_idx == 0) || this.reset_each_trial)',c:'R',p:'0.00',d:'0',F:'1'}
+c3741:[{dummy:0}
+,{anchor:'cvg3744',cr:'m',items:[{s:'3',x:'FC',z:'((trial_idx == 0) || this.reset_each_trial)',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(trial_idx == 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'this.reset_each_trial',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -819,8 +819,8 @@ c3719:[{dummy:0}
 ,{n:'4',z:'this.reset_each_trial_1',h1:'0',t:'c',c1:'~(trial_idx == 0)'}
 ]}
 ],
-e3727:[{dummy:0}
-,{anchor:'cvg3729',cr:'m',items:[{s:'3',x:'FE',z:'((result.obs_not_exp_count != 0) || (result.exp_not_obs_count != 0))',c:'R',p:'0.00',d:'0',F:'1'}
+e3749:[{dummy:0}
+,{anchor:'cvg3751',cr:'m',items:[{s:'3',x:'FE',z:'((result.obs_not_exp_count != 0) || (result.exp_not_obs_count != 0))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(result.obs_not_exp_count != 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(result.exp_not_obs_count != 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -831,8 +831,8 @@ e3727:[{dummy:0}
 ,{n:'4',z:'(result.exp_not_obs_count != 0)_1',h1:'0',t:'e',c1:'~(result.obs_not_exp_count != 0)'}
 ]}
 ],
-c3798:[{dummy:0}
-,{anchor:'cvg3800',cr:'m',items:[{s:'3',x:'FC',z:'((j >= 0) && (this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp]))',c:'R',p:'0.00',d:'0',F:'1'}
+c3820:[{dummy:0}
+,{anchor:'cvg3822',cr:'m',items:[{s:'3',x:'FC',z:'((j >= 0) && (this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp]))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(j >= 0)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -843,8 +843,8 @@ c3798:[{dummy:0}
 ,{n:'4',z:'(this.wait_used[this.sorted_idx[j]] > this.wait_used[tmp])_1',h1:'0',t:'c',c1:'(j >= 0)'}
 ]}
 ],
-c3833:[{dummy:0}
-,{anchor:'cvg3836',cr:'m',items:[{s:'3',x:'FC',z:'(this.sb_reset_each_trial && (this.m_sram_scoreboard != null))',c:'R',p:'0.00',d:'0',F:'1'}
+c3857:[{dummy:0}
+,{anchor:'cvg3860',cr:'m',items:[{s:'3',x:'FC',z:'(this.sb_reset_each_trial && (this.m_sram_scoreboard != null))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'this.sb_reset_each_trial',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
 ,{z:'(this.m_sram_scoreboard != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
@@ -855,8 +855,8 @@ c3833:[{dummy:0}
 ,{n:'4',z:'(this.m_sram_scoreboard != null)_1',h1:'0',t:'c',c1:'this.sb_reset_each_trial'}
 ]}
 ],
-c3888:[{dummy:0}
-,{anchor:'cvg3892',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_sram_scoreboard != null) && (result.mismatches > this.m_base_mismatch_q_sz))',c:'R',p:'0.00',d:'0',F:'1'}
+c3913:[{dummy:0}
+,{anchor:'cvg3917',cr:'m',items:[{s:'3',x:'FC',z:'((this.m_sram_scoreboard != null) && (result.mismatches > this.m_base_mismatch_q_sz))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
 ,{z:'(this.m_sram_scoreboard != null)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
 ,{z:'(result.mismatches > this.m_base_mismatch_q_sz)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}

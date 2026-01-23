@@ -10,6 +10,7 @@ tb/SRAM_tests/seq_sram_write.svh
 tb/SRAM_tests/test_sram_base.svh
 tb/SRAM_tests/test_sram_corner_cases.svh
 tb/SRAM_tests/test_sram_sweep_all.sv
+tb/SRAM_tests/test_sram_walking_bits.svh
 tb/apb_tb_pkg.sv
 tb/coverage_component.svh
 tb/coverage_component_sram.svh

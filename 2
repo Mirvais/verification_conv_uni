@@ -31,11 +31,11 @@ TB_TOP="tb_top"
 # test_sram_smoke
 # test_sram_sweep_all
 # test_sram_corner_cases
-#
+#test_sram_walking_bits
 # To override from terminal:
 #   TEST_OVERRIDE=test_two_window ./run_tb.sh
 
-CURRENT_TEST="test_sram_walking_bits"
+CURRENT_TEST="test_sram_corner_cases"
 if [[ -n "${TEST_OVERRIDE:-}" ]]; then
   CURRENT_TEST="$TEST_OVERRIDE"
 fi

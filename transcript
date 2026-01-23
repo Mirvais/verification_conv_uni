@@ -12,8 +12,8 @@
 # //  is prohibited from disclosure under the Trade Secrets Act,
 # //  18 U.S.C. Section 1905.
 # //
-# vsim -i -wlf /h/d9/f/yu6010lu-s/verification_conv_uni_main/wave.wlf -coverage -uvmcontrol=all -sv_seed 1769148033 -voptargs="+acc" -L GEO_LIB -L MEMORY -L mtiUvm "+UVM_NO_RELNOTES" "+UVM_VERBOSITY=UVM_HIGH" "+UVM_TESTNAME=test_sram_walking_bits" -do "
-# transcript file {/h/d9/f/yu6010lu-s/verification_conv_uni_main/logs/transcript_20260123_0700.log};
+# vsim -i -wlf /h/d9/f/yu6010lu-s/verification_conv_uni_main/wave.wlf -coverage -uvmcontrol=all -sv_seed 1769150467 -voptargs="+acc" -L GEO_LIB -L MEMORY -L mtiUvm "+UVM_NO_RELNOTES" "+UVM_VERBOSITY=UVM_HIGH" "+UVM_TESTNAME=test_sram_corner_cases" -do "
+# transcript file {/h/d9/f/yu6010lu-s/verification_conv_uni_main/logs/transcript_20260123_0741.log};
 # onbreak stop;
 # onfinish stop;
 # onfinish final;
@@ -23,7 +23,7 @@
 # run -all;
 # coverage save coverage_reports/cov.ucdb;
 # " work.tb_top 
-# Start time: 07:00:40 on Jan 23,2026
+# Start time: 07:41:12 on Jan 23,2026
 # ** Warning: (vsim-8891) All optimizations are turned off because the -novopt switch is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features please see the User's Manual section on Preserving Object Visibility with vopt.
 # Loading sv_std.std
 # Loading work.reset_if
@@ -46,4 +46,4 @@
 # Loading mtiUvm.questa_uvm_pkg
 # Loading /usr/local-eit/cad2/mentor/ams171/questasim/v10.6_1/uvm-1.1d/linux_x86_64/uvm_dpi.so
 # 
-# transcript file {/h/d9/f/yu6010lu-s/verification_conv_uni_main/logs/transcript_20260123_0700.log}
+# transcript file {/h/d9/f/yu6010lu-s/verification_conv_uni_main/logs/transcript_20260123_0741.log}

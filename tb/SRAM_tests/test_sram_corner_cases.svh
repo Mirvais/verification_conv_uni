@@ -167,11 +167,13 @@ class test_sram_corner_cases extends test_sram_base;
 //==============================================================================================
 virtual function void configure_coverage();
   coverage_component_sram cov;
-  if (uvm_config_db#(coverage_component_sram)::get(null, "", "coverage_handle_sram", cov)) begin
-    cov.enable_driver_intent_cov(1);
-    cov.enable_pin_protocol_cov(1);
+  if (!uvm_config_db#(coverage_component_sram)::get(null, "", "coverage_handle_sram", cov)) begin
+    `uvm_fatal(get_name(), "Cannot get coverage_handle_sram")
   end
+  cov.enable_driver_intent_cov(1);
+  cov.enable_pin_protocol_cov(1); 
 endfunction
+
 
 
 //=================================================================================================

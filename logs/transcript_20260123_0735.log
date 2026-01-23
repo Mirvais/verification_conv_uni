@@ -1,0 +1,111 @@
+# 
+# onbreak stop
+#  Warning: onbreak command for use within macro
+# 
+# onfinish stop
+# 
+# onfinish final
+# 
+# do uvm_geo.do
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# tb_top.dut.convolver.sram.DUT_ST_SPHS_2048x32m8_mem2015  INFORMATION
+# ***************************************
+# The Model is Operating in TIMING MODE
+# Please make sure that SDF is properly annotated otherwise dummy values will be used
+#                  All Messages are Switched ON
+# Configurable Fault Functionality is OFF
+# ***************************************
+# tb_top.dut_sram.DUT_ST_SPHS_2048x32m8_mem2015  INFORMATION
+# ***************************************
+# The Model is Operating in TIMING MODE
+# Please make sure that SDF is properly annotated otherwise dummy values will be used
+#                  All Messages are Switched ON
+# Configurable Fault Functionality is OFF
+# ***************************************
+# UVM_INFO @ 0.00 ns: reporter [RNTST] Running test test_sram_walking_bits...
+#    RESET agent is alive.... [0.00 ns]
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0.00 ns: reporter [Questa UVM] End Of Elaboration
+# ================================================
+#   [test_sram_walking_bits] TRIAL 0  (time 0.00 ns)
+# ================================================
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# |  [test_sram_walking_bits] TRIAL 0: No parallel disturbance actions
+# |  [test_sram_walking_bits] TRIAL 0: Finished SRAM write sequences (threads=1) at time=10565.00 ns
+# 
+# do streams.do
+# ** Error: Unrecognized dataset prefix: 
+# Executing ONERROR command at macro ./streams.do line 10
+# ** Error: Unrecognized dataset prefix: 
+# Executing ONERROR command at macro ./streams.do line 60
+# ** Error: Unrecognized dataset prefix: 
+# Executing ONERROR command at macro ./streams.do line 101
+# |  [test_sram_walking_bits] TRIAL 0: Finished SRAM read sequence at time=21145.00 ns
+#    [test_sram_walking_bits] writes=528 reads=528 mism=512  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_walking_bits] FAIL
+#    [test_sram_walking_bits] MISMATCH DETAILS (showing 10/512):
+#      [test_sram_walking_bits] mm[0] addr=0x40 exp=0x00000000 obs=0x80000000  exp_id=0 obs_id=528 lat=1 t=10605.00 ns
+#      [test_sram_walking_bits] mm[1] addr=0x41 exp=0x00000000 obs=0x80000000  exp_id=33 obs_id=529 lat=1 t=10625.00 ns
+#      [test_sram_walking_bits] mm[2] addr=0x42 exp=0x00000000 obs=0x80000000  exp_id=66 obs_id=530 lat=1 t=10645.00 ns
+#      [test_sram_walking_bits] mm[3] addr=0x43 exp=0x00000000 obs=0x80000000  exp_id=99 obs_id=531 lat=1 t=10665.00 ns
+#      [test_sram_walking_bits] mm[4] addr=0x44 exp=0x00000000 obs=0x80000000  exp_id=132 obs_id=532 lat=1 t=10685.00 ns
+#      [test_sram_walking_bits] mm[5] addr=0x45 exp=0x00000000 obs=0x80000000  exp_id=165 obs_id=533 lat=1 t=10705.00 ns
+#      [test_sram_walking_bits] mm[6] addr=0x46 exp=0x00000000 obs=0x80000000  exp_id=198 obs_id=534 lat=1 t=10725.00 ns
+#      [test_sram_walking_bits] mm[7] addr=0x47 exp=0x00000000 obs=0x80000000  exp_id=231 obs_id=535 lat=1 t=10745.00 ns
+#      [test_sram_walking_bits] mm[8] addr=0x48 exp=0x00000000 obs=0x80000000  exp_id=264 obs_id=536 lat=1 t=10765.00 ns
+#      [test_sram_walking_bits] mm[9] addr=0x49 exp=0x00000000 obs=0x80000000  exp_id=297 obs_id=537 lat=1 t=10785.00 ns
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 21185.00 ns: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# *****************************************************
+# SRAM SCOREBOARD SUMMARY
+#   SRAM txns seen              : 1056
+# -----------------------------------------------------
+#   Writes requested            : 528
+#   Reads  requested            : 528
+# -----------------------------------------------------
+#   Read compare stats (consumed pairs):
+#     Matches                   : 16
+#     Mismatches                : 512
+# -----------------------------------------------------
+#   Queues:
+#     Observed but not expected : 0
+#     Expected but not observed : 0
+#     Mismatch records          : 512
+#     Reads from unwritten      : 0
+# -----------------------------------------------------
+#   Policy:
+#     match_requires_addr       : 1
+#     match_requires_data       : 1
+#     check_uninitialized_reads : 0
+# *****************************************************
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    5
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     3
+# [RNTST]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /usr/local-eit/cad2/mentor/ams171/questasim/v10.6_1/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 21185 ns  Iteration: 54  Instance: :tb_top
+# Break in Task std:mailbox::get at /usr/local-eit/cad2/mentor/ams171/questasim/v10.6_1/linux_x86_64/../verilog_src/std/std.sv line 41
+# Simulation Breakpoint: Break in Task std:mailbox::get at /usr/local-eit/cad2/mentor/ams171/questasim/v10.6_1/linux_x86_64/../verilog_src/std/std.sv line 41
+# MACRO ./streams.do PAUSED at line 109
+# End time: 07:35:53 on Jan 23,2026, Elapsed time: 0:00:32
+# Errors: 9, Warnings: 1

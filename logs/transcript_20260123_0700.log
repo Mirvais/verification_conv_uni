@@ -108,3 +108,7 @@
 # Simulation Breakpoint: Break in Task std:mailbox::get at /usr/local-eit/cad2/mentor/ams171/questasim/v10.6_1/linux_x86_64/../verilog_src/std/std.sv line 41
 # MACRO ./streams.do PAUSED at line 109
 coverage report -detail -cvg -directive -comments -file fcover_report.txt -noa :apb_tb_pkg:coverage_component_sram:m_cg_driver_intent
+coverage report -detail -cvg -directive -comments -file fcover_report.txt -noa :apb_tb_pkg:coverage_component_sram:m_cg_pin_protocol
+coverage report -detail -cvg -directive -comments -file fcover_report.txt -noa :apb_tb_pkg:coverage_component_sram:m_cg_pin_protocol
+# End time: 07:28:07 on Jan 23,2026, Elapsed time: 0:27:27
+# Errors: 9, Warnings: 1
