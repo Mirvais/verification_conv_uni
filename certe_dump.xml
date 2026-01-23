@@ -1,5 +1,5 @@
 <certe_dump>
-  <instance type=" test_sram_corner_cases "> 
+  <instance type=" test_sram_walking_bits "> 
      uvm_test_top 
   
      <instance type=" tb_env "> 

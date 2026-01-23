@@ -104,6 +104,7 @@ package apb_tb_pkg;
     //`include "test_sram_smoke.svh"
     `include "test_sram_sweep_all.sv"
     `include "test_sram_corner_cases.svh"
+    `include "test_sram_walking_bits.svh"
 
 
 endpackage : apb_tb_pkg
