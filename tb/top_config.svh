@@ -12,7 +12,8 @@ class top_config extends uvm_object;
         TB_MODE_SRAM = 1
     } tb_mode_e;
 
-    tb_mode_e tb_mode = TB_MODE_APB;
+    //tb_mode_e tb_mode = TB_MODE_APB;
+    tb_mode_e tb_mode = TB_MODE_SRAM;
 
     //==========================
     // Global transaction-print flags

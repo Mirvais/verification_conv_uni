@@ -12,6 +12,7 @@ tb/SRAM_tests/test_sram_corner_cases.svh
 tb/SRAM_tests/test_sram_sweep_all.sv
 tb/apb_tb_pkg.sv
 tb/coverage_component.svh
+tb/coverage_component_sram.svh
 tb/read_from_file.sv
 tb/reference_model.svh
 tb/scoreboard.svh

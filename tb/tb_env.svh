@@ -16,13 +16,14 @@ class tb_env extends uvm_env;
     scoreboard          m_scoreboard;
 
     // waits-per-trial coverage component
-    coverage_component m_cov;
+    coverage_component  m_cov;
 
     //==========================
     // SRAM verification components
     //==========================
     sram_agent          m_sram_agent;
     sram_scoreboard     m_sram_scoreboard;
+    coverage_component_sram  m_cov_sram;
 
     //==========================
     // Constructor
@@ -161,6 +162,13 @@ class tb_env extends uvm_env;
                     m_sram_scoreboard
                 );
 
+m_cov_sram = coverage_component_sram::type_id::create("m_cov_sram", this);
+
+uvm_config_db#(sram_config)::set(this, "m_cov_sram*", "sram_config", m_top_config.m_sram_config);
+
+uvm_config_db#(coverage_component_sram)::set(null, "*", "coverage_handle_sram", m_cov_sram);
+
+
         end // if SRAM mode
 
     endfunction : build_phase
@@ -212,6 +220,9 @@ class tb_env extends uvm_env;
             // SRAM driver → SRAM scoreboard (requests/responses)
             //-----------------
             m_sram_agent.m_driver.driver_analysis_port.connect(m_sram_scoreboard.m_drv_ap);
+
+            // SRAM driver → coverage component (driver-intent coverage: latency/addr/pattern)
+            m_sram_agent.m_driver.driver_analysis_port.connect(m_cov_sram.m_drv_imp);
 
             //-----------------
             // SRAM monitor → SRAM scoreboard (observations)  (disabled for now)

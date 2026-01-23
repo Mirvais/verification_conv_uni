@@ -11,7 +11,7 @@ RTL_DIR="$BASE_GEO/rtl"
 TB_DIR="$BASE_GEO/tb"
 LIB_DIR="$BASE_GEO/libs"
 
-TECH_LIBS_PATH="/h/dc/s/mi7857mo-s/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog"
+TECH_LIBS_PATH="/usr/local-eit/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog"
 
 # ======================================================
 # Testbench top
@@ -35,7 +35,7 @@ TB_TOP="tb_top"
 # To override from terminal:
 #   TEST_OVERRIDE=test_two_window ./run_tb.sh
 
-CURRENT_TEST="test_FSM_rst_state"
+CURRENT_TEST="test_sram_corner_cases"
 if [[ -n "${TEST_OVERRIDE:-}" ]]; then
   CURRENT_TEST="$TEST_OVERRIDE"
 fi

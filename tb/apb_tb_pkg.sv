@@ -61,6 +61,7 @@ package apb_tb_pkg;
     `include "seq_sram_base.svh"
     `include "seq_sram_write.svh"
     `include "seq_sram_read.svh"
+    `include "coverage_component_sram.svh"
 
 
     //==================

@@ -128,7 +128,8 @@ virtual class test_sram_base extends test_base;
         if (m_sram_cfg.m_vif == null) begin
             `uvm_fatal(get_name(), "<m_top_config.m_sram_config.m_vif> is null in test_sram_base!")
         end
-
+        //-----------------
+        configure_coverage();
     endfunction : build_phase
 
 
@@ -158,6 +159,17 @@ virtual class test_sram_base extends test_base;
 
     endfunction : default_configure_flow
 
+
+//=========================
+// Hook: coverage configuration (tests override)
+//=========================
+virtual function void configure_coverage();
+  coverage_component_sram cov;
+  if (uvm_config_db#(coverage_component_sram)::get(null, "", "coverage_handle_sram", cov)) begin
+    cov.enable_driver_intent_cov(1);
+    cov.enable_pin_protocol_cov(1);
+  end
+endfunction : configure_coverage
 
     //=========================
     // Hook: SRAM write randomization

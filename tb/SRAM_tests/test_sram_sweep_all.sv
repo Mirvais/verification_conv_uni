@@ -80,6 +80,16 @@ class test_sram_sweep_all extends test_sram_base;
 
     endfunction : configure_flow
 
+//==============================================================================================
+// Coverage config
+//==============================================================================================
+virtual function void configure_coverage();
+  coverage_component_sram cov;
+  if (uvm_config_db#(coverage_component_sram)::get(null, "", "coverage_handle", cov)) begin
+    cov.enable_driver_intent_cov(1);
+    cov.enable_pin_protocol_cov(0);
+  end
+endfunction
 
 
 //==============================================================================================

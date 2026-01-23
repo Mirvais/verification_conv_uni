@@ -1,0 +1,216 @@
+# 
+# onbreak stop
+#  Warning: onbreak command for use within macro
+# 
+# onfinish stop
+# 
+# onfinish final
+# 
+# do uvm_geo.do
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# tb_top.dut.convolver.sram.DUT_ST_SPHS_2048x32m8_mem2015  INFORMATION
+# ***************************************
+# The Model is Operating in TIMING MODE
+# Please make sure that SDF is properly annotated otherwise dummy values will be used
+#                  All Messages are Switched ON
+# Configurable Fault Functionality is OFF
+# ***************************************
+# tb_top.dut_sram.DUT_ST_SPHS_2048x32m8_mem2015  INFORMATION
+# ***************************************
+# The Model is Operating in TIMING MODE
+# Please make sure that SDF is properly annotated otherwise dummy values will be used
+#                  All Messages are Switched ON
+# Configurable Fault Functionality is OFF
+# ***************************************
+# UVM_INFO @ 0.00 ns: reporter [RNTST] Running test test_sram_corner_cases...
+#    RESET agent is alive.... [0.00 ns]
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0.00 ns: reporter [Questa UVM] End Of Elaboration
+# ================================================
+#   [test_sram_corner_cases] TRIAL 0  (time 0.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 0: case=all_zeros  addr=0x10  wdata=0x00000000  force_writen_x=0
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# |  [test_sram_corner_cases] TRIAL 0: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 1  (time 85.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 1: case=all_ones  addr=0x10  wdata=0xffffffff  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 1: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 2  (time 165.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 2: case=lsb_only  addr=0x10  wdata=0x00000001  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 2: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 3  (time 245.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 3: case=msb_only  addr=0x10  wdata=0x80000000  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 3: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 4  (time 325.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 4: case=alt_A  addr=0x10  wdata=0xaaaaaaaa  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 4: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 5  (time 405.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 5: case=alt_5  addr=0x10  wdata=0x55555555  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 5: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 6  (time 485.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 6: case=byte_lane_00FF  addr=0x10  wdata=0x00ff00ff  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 6: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 7  (time 565.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 7: case=byte_lane_FF00  addr=0x10  wdata=0xff00ff00  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 7: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 8  (time 645.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 8: case=marker_deadbeef  addr=0x10  wdata=0xdeadbeef  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 8: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 9  (time 725.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 9: case=wdata_mixed_11xx  addr=0x10  wdata=0x11xx11xx  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 9: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 10  (time 805.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 10: case=wdata_leading_X_upper16  addr=0x10  wdata=0xxxxx0000  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 10: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 11  (time 885.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 11: case=wdata_trailing_X_lower16  addr=0x10  wdata=0x0000xxxx  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 11: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 12  (time 965.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 12: case=wdata_all_X  addr=0x10  wdata=0xxxxxxxxx  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 12: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] PASS
+# ================================================
+#   [test_sram_corner_cases] TRIAL 13  (time 1045.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 13: case=wdata_leading_Z_upper16  addr=0x10  wdata=0xzzzz0000  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 13: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=1  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] FAIL
+#    [test_sram_corner_cases] MISMATCH DETAILS (showing 1/1):
+#      [test_sram_corner_cases] mm[0] addr=0x10 exp=0xzzzz0000 obs=0xxxxx0000  exp_id=26 obs_id=27 lat=1 t=1095.00 ns
+# ================================================
+#   [test_sram_corner_cases] TRIAL 14  (time 1125.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 14: case=wdata_all_Z  addr=0x10  wdata=0xzzzzzzzz  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 14: No parallel disturbance actions
+#    [test_sram_corner_cases] writes=1 reads=1 mism=1  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] FAIL
+#    [test_sram_corner_cases] MISMATCH DETAILS (showing 1/1):
+#      [test_sram_corner_cases] mm[0] addr=0x10 exp=0xzzzzzzzz obs=0xxxxxxxxx  exp_id=28 obs_id=29 lat=1 t=1175.00 ns
+# ================================================
+#   [test_sram_corner_cases] TRIAL 15  (time 1205.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 15: case=addr_all_X  addr=0xx  wdata=0x12345678  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 15: No parallel disturbance actions
+# tb_top.dut_sram.DUT_ST_SPHS_2048x32m8_mem2015.ST_SPHS_2048x32m8_L_maininst.WriteCycle - 1225.00 ns (MSG_ID 008) WARNING: Write Port:  Illegal Value on Address Bus. Memory Corrupted 
+# tb_top.dut_sram.DUT_ST_SPHS_2048x32m8_mem2015.ST_SPHS_2048x32m8_L_maininst.ReadCycle - 1245.00 ns (MSG_ID 008) WARNING: Read Port:  Illegal Value on Address Bus. Memory and Output Corrupted 
+#    [test_sram_corner_cases] writes=1 reads=1 mism=1  unpaired=0 (obs_not_exp=0 exp_not_obs=0)
+#    [test_sram_corner_cases] FAIL
+#    [test_sram_corner_cases] MISMATCH DETAILS (showing 1/1):
+#      [test_sram_corner_cases] mm[0] addr=0xx exp=0x12345678 obs=0xxxxxxxxx  exp_id=30 obs_id=31 lat=1 t=1255.00 ns
+# ================================================
+#   [test_sram_corner_cases] TRIAL 16  (time 1285.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 16: case=addr_all_Z  addr=0xz  wdata=0x12345678  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 16: No parallel disturbance actions
+# tb_top.dut_sram.DUT_ST_SPHS_2048x32m8_mem2015.ST_SPHS_2048x32m8_L_maininst.WriteCycle - 1305.00 ns (MSG_ID 008) WARNING: Write Port:  Illegal Value on Address Bus. Memory Corrupted 
+# tb_top.dut_sram.DUT_ST_SPHS_2048x32m8_mem2015.ST_SPHS_2048x32m8_L_maininst.ReadCycle - 1325.00 ns (MSG_ID 008) WARNING: Read Port:  Illegal Value on Address Bus. Memory and Output Corrupted 
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=2 (obs_not_exp=1 exp_not_obs=1)
+#    [test_sram_corner_cases] FAIL
+#    [test_sram_corner_cases] OBS_NOT_EXP READS (showing 1/1):
+#      [test_sram_corner_cases] obs[0] addr=0xx rdata=0xxxxxxxxx  obs_id=33 lat=1
+#    [test_sram_corner_cases] EXP_NOT_OBS WRITES (showing 1/1):
+#      [test_sram_corner_cases] exp[0] addr=0xz wdata=0x12345678  exp_id=32
+# ================================================
+#   [test_sram_corner_cases] TRIAL 17  (time 1365.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 17: case=addr_mixed_X  addr=0xXXX  wdata=0x12345678  force_writen_x=0
+# |  [test_sram_corner_cases] TRIAL 17: No parallel disturbance actions
+# tb_top.dut_sram.DUT_ST_SPHS_2048x32m8_mem2015.ST_SPHS_2048x32m8_L_maininst.WriteCycle - 1385.00 ns (MSG_ID 008) WARNING: Write Port:  Illegal Value on Address Bus. Memory Corrupted 
+# tb_top.dut_sram.DUT_ST_SPHS_2048x32m8_mem2015.ST_SPHS_2048x32m8_L_maininst.ReadCycle - 1405.00 ns (MSG_ID 008) WARNING: Read Port:  Illegal Value on Address Bus. Memory and Output Corrupted 
+#    [test_sram_corner_cases] writes=1 reads=1 mism=0  unpaired=2 (obs_not_exp=1 exp_not_obs=1)
+#    [test_sram_corner_cases] FAIL
+#    [test_sram_corner_cases] OBS_NOT_EXP READS (showing 1/1):
+#      [test_sram_corner_cases] obs[0] addr=0xx rdata=0xxxxxxxxx  obs_id=35 lat=1
+#    [test_sram_corner_cases] EXP_NOT_OBS WRITES (showing 1/1):
+#      [test_sram_corner_cases] exp[0] addr=0xXXX wdata=0x12345678  exp_id=34
+# ================================================
+#   [test_sram_corner_cases] TRIAL 18  (time 1445.00 ns)
+# ================================================
+# |  [test_sram_corner_cases] TRIAL 18: case=writen_forced_X  addr=0x10  wdata=0xcafebabe  force_writen_x=1
+# UVM_FATAL /h/d9/f/yu6010lu-s/verification_conv_uni_main/tb/SRAM_tests/test_sram_corner_cases.svh(294) @ 1445.00 ns: uvm_test_top [uvm_test_top] Invalid WRITEn HDL path for force: tb_top.sram_if.WRITEn (set sram_writen_hdl_path)
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    1
+# ** Report counts by id
+# [Questa UVM]     3
+# [RNTST]     1
+# [uvm_test_top]     1
+# ** Note: $finish    : /usr/local-eit/cad2/mentor/ams171/questasim/v10.6_1/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh(292)
+#    Time: 1445 ns  Iteration: 1  Region: :apb_tb_pkg::test_sram_base::run_phase
+# |  [test_sram_corner_cases] TRIAL 18: No parallel disturbance actions
+# Break in Module ST_SPHS_2048x32m8_L_main at /usr/local-eit/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013.v line 3954
+# Simulation Breakpoint: Break in Module ST_SPHS_2048x32m8_L_main at /usr/local-eit/cad2/cmpstm/oldmems/mem2015/SPHS_151013-141496/behaviour/verilog/SPHS_151013.v line 3954
+# MACRO ./uvm_geo.do PAUSED at line 52
+coverage report -detail -cvg -directive -comments -file fcover_report.txt -noa :apb_tb_pkg:coverage_component_sram:m_cg_driver_intent
+coverage report -detail -cvg -directive -comments -file fcover_report.txt -noa :apb_tb_pkg:coverage_component_sram:m_cg_pin_protocol
+coverage report -detail -cvg -directive -comments -file fcover_report.txt -noa :apb_tb_pkg:coverage_component_sram:m_cg_pin_protocol
+# End time: 05:54:42 on Jan 23,2026, Elapsed time: 0:09:39
+# Errors: 0, Warnings: 1
